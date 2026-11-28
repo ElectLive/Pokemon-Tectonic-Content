@@ -14,19 +14,19 @@ The only thing that's certain here is the battling as Trainers duke it out over 
 But for now, we'll be providing live coverage of the event. Over and out.
 But for now, we'll be providing live coverage of the event. Over and out.
 Uh -- yes? Did you want to ask me something?
-Uh -- yes? Did you want to ask me something?
+Hã -- sim? Você queria me perguntar alguma coisa?
 Well then don't -- can you not -- I'm not a big fan of being stared at.
-Well then don't -- can you not -- I'm not a big fan of being stared at.
+Bom, então não fica – dá para você não – eu não gosto muito de ser encarada.
 I just like... I’m a wanderer. Or, rather, not a wanderer -- but I don't have a home -- or, well -- excuse me. I spend most of my time in caves.
-I just like... I’m a wanderer. Or, rather, not a wanderer -- but I don't have a home -- or, well -- excuse me. I spend most of my time in caves.
+Eu sou só, tipo... sou uma viajante. Ou, melhor, não uma viajante – mas eu não tenho uma casa – ou, bem – desculpa. Eu passo a maior parte do meu tempo em cavernas.
 I don't know? I mean -- no, I know, but rather I'm not sure why -- I mean, what kind of question is that? I'm a Pokémon trainer.
-I don't know? I mean -- no, I know, but rather I'm not sure why -- I mean, what kind of question is that? I'm a Pokémon trainer.
+Eu não sei? Quer dizer – não, eu sei, é só que eu não sei porque você – quer dizer, que tipo de pergunta é essa? Sou uma treinadora Pokémon.
 Or I was. And I’m... rather good at it. And not much else.
-Or I was. And I’m... rather good at it. And not much else.
+Ou melhor, eu era. E eu… eu sou muito boa nisso. E em quase mais nada.
 A friend's. Just a friend's. I'm good at -- they entrust me with the training. I get results.
-A friend's. Just a friend's. I'm good at -- they entrust me with the training. I get results.
+De um dos meus amigos. Só isso. Eu sou boa em – meus amigos confiam em mim para treinar. Eu trago resultados.
 I mean, that sounds -- that's not what I really meant. I'm -- I'm -- I was -- let's move on.
-I mean, that sounds -- that's not what I really meant.  I'm -- I'm -- I was -- let's move on.
+Quer dizer, isso soou – não foi isso que eu quis dizer. Eu sou – eu sou – eu era – vamos continuar.
 Heyo, \PN. Hear you’ve been busy.
 Heyo, \PN. Hear you’ve been busy.
 You’re just racking up badges like they’re nothing, huh? Mavis must be so proud.
@@ -460,13 +460,13 @@ Meet me in the Sandstone Estuary, on that sandbar full of junk.
 Quickly!
 Quickly!
 No.
-No.
+Não.
 Why are you down here?
-Why are you down here?
+Por que está aqui embaixo?
 Who are you?
-Who are you?
+Quem é você?
 Whose Pokémon are those?
-Whose Pokémon are those?
+De quem são esses Pokémon?
 How do you know?
 How do you know?
 I doubt it.
@@ -7644,357 +7644,357 @@ Less than optimal.
 Não muito ideais.
 [Map120]
 An extreme force pushes back!
-An extreme force pushes back!
+Uma força extrema te empurra para trás!
 ...Ain’t really feelin’ it today, \PN.
-...Ain’t really feelin’ it today, \PN.
+...Num tô muito afim hoje, \PN.
 Y’know, I’m a fan of yours, gotta admit. Like your style. Like how you move. Like how you fight.
-Y’know, I’m a fan of yours, gotta admit. Like your style. Like how you move. Like how you fight.
+Sabe, eu sô fãzona tua, eu tenho qui admití. Eu gosto do teu istilo. Do jeito qui tu si move. Do jeito qui tu luta.
 Remind me of Yez, more than a li’l. But... I just ain’t feelin’ up to small talk. Today’s a day for big happenings, y’see?
-Remind me of Yez, more than a li’l. But... I just ain’t feelin’ up to small talk. Today’s a day for big happenings, y’see?
+Mi lembra da Yez, bem mais do que só um cadin. Mas... eu num tô no crima pra ficá de prosa. Hoje é um grande dia, sabe?
 Sure hope so. It ain’t exactly subtle. So, now, let’s figure this out 'tween you and me.
-Sure hope so. It ain’t exactly subtle. So, now, let’s figure this out 'tween you and me.
+Ispero qui sim. Num é exatamente uma coisa muito discreta. Intão, agora, vamo deecidí entre eu i ocê.
 Which of us is better, who’s gonna be the one going down there, the whole shebang.
-Which of us is better, who’s gonna be the one going down there, the whole shebang.
+Quem é mió, quem é qui vai descê lá, a coisarada toda.
 You even gotta ask ‘bout that? Y’know how this goes. Always.
-You even gotta ask ‘bout that? Y’know how this goes. Always.
+Ocê ainda tem qui perguntá? Ocê sabe como isso funciona. Sempre.
 Ain’t no other way for us folks. We got somethin’ to figure out: which one of us is gonna have to give Yez a talking-to.
-Ain’t no other way for us folks. We got somethin’ to figure out: which one of us is gonna have to give Yez a talking-to.
+Num tem oto jeito pra gente como nóis. A gente tem qui decidí uma coisa: quem di nóis é qui vai tê qui conversá com a Yez.
 Oh, don’tcha go callin’ it a crush. Just got a lot of traits I’m half-partial to.
-Oh, don’tcha go callin’ it a crush. Just got a lot of traits I’m half-partial to.
+Ah, num fica aí achano qui é uma quedinha. Ocê só acontece di tê um monte di característica qui mi agradam bastante.
 Ain’t 'bout to change what we gotta do. One of us gotta go down there.
-Ain’t 'bout to change what we gotta do. One of us gotta go down there.
+Mas isso num vai mudá u qui nóis vai tê qui fazê. Um di nóis vai tê qui descê lá.
 I’m her friend. You’re her... well, you’re a lotta things.
-I’m her friend. You’re her... well, you’re a lotta things.
+Eu sou amiga dela. Ocê... bem, ocê é um mundaréu di coisa.
 I figure you got a better chance of beating her than I do, but I gotta double-check.
-I figure you got a better chance of beating her than I do, but I gotta double-check.
+Eu acho qui ocê tem uma chance mió di derrotá ela du qui eu tenho, mas eu ainda quero tê certeza.
 Aw, who am I kiddin’? I’m nervous, kid. I ain’t got the guts to face her and tell her what needs sayin’.
-Aw, who am I kiddin’? I’m nervous, kid. I ain’t got the guts to face her and tell her what needs sayin’.
+Ah, quem qui eu tô enganano? Eu tô nervosa, jóvi. Eu num tenho corage di encará ela i colocá as carta sobre a mesa.
 So c’mon. Gimme an excuse to give up.
-So c’mon. Gimme an excuse to give up.
+Intão, pur favô, mi dá uma discurpa pra disistí.
 Figured if there was one thing ya could do, it’d be this.
-Figured if there was one thing ya could do, it’d be this.
+Imaginei qui, si tivesse uma coisa qui ocê seria capaz di fazê, siria isso.
 Hah! Knew I liked you.
-Hah! Knew I liked you.
+Hah! Eu sabia qui gostava d'ocê.
 Nah. Never could say no to her, not when it mattered.
-Nah. Never could say no to her, not when it mattered.
+Nem. Nunca consiguí dizê não pra ela. Não quando importava di verdade.
 You let me know when you’re 'bout ready, and we’ll do this. Ain’t no two ways about it.
-You let me know when you’re 'bout ready, and we’ll do this. Ain’t no two ways about it.
+Pode falá comigo quando tivé si preparado. Num tem otro jeito di resolvê isso.
 Take your time and make it good. I wanna be facin’ the whole nine yards, y’hear?
-Take your time and make it good. I wanna be facin’ the whole nine yards, y’hear?
+Leva o tempo qui precisá i num pega leve. Eu quero enfrentá o pacote completo, tá mi entendendo?
 Ah, good. Prove me right. Show me I ain’t nothin’.
-Ah, good. Prove me right. Show me I ain’t nothin’.
+Ah, ótimo. Prova qui eu tô certa. Mostra qui eu num sô nada dimais.
 But, uh, I ain’t ‘bout to go down easy. \PN, meet the team I’ve been honing since the good ol’ days. Meet Drag-Mag.
-But, uh, I ain’t ‘bout to go down easy. \PN, meet the team I’ve been honing since the good ol’ days. Meet Drag-Mag.
+Mas, hã, eu também num vô pegá leve. \PN, conheça a equipe qui eu tenho treinado desd'os bom i véio tempo da Chasm. Conheça a Drag-Mag.
 ...'Bout figures.
-...'Bout figures.
+...Foi u qui imaginei.
 Well, I ain’t gonna sugarcoat it: it’s your job now. Always was, lookin’ at it a certain kinda way.
-Well, I ain’t gonna sugarcoat it: it’s your job now.  Always was, lookin’ at it a certain kinda way.
+Bão, eu num vô ficá fazeno rodeio: o trabaio é todo seu agora. Sempre foi, oiando mió agora.
 Go down there. Talk some sense into her. Y’know how. Ain’t much else to say, is there?
-Go down there. Talk some sense into her. Y’know how. Ain’t much else to say, is there?
+Vai lá imbaixo. Tenta convencê ela a mudá di ideia. Ocê sabe como. Num tem muito mais a sê falado, tem?
 You know whatcha gotta do. Don’t need me holdin’ your hand. Good kid.
-You know whatcha gotta do. Don’t need me holdin’ your hand. Good kid.
+Ocê sabe o que precisa fazê. Num precisa qui eu fique sigurano a sua mãozinha. Criança obediente.
 Oh, don’tcha go thankin’ me yet. I ain’t done nothin’ for ya. Nothin’ material.
-Oh, don’tcha go thankin’ me yet. I ain’t done nothin’ for ya. Nothin’ material.
+Ah, num mi agradece ainda. Num fiz nada pr'ocê. Nada materiar.
 I was plannin’ to.
-I was plannin’ to.
+Eu tinha até pensado em fazê isso.
 I ain’t ‘bout to go down there myself with ya – it’s a private affair. Can’t ruin my reputation by barging on in and making a muck of things.
-I ain’t ‘bout to go down there myself with ya – it’s a private affair. Can’t ruin my reputation by barging on in and making a muck of things.
+Mas eu num posso descê lá c'ocê – é um assunto privado. Num posso istragá a minha reputação tentando metê a cuié onde eu num sô chamada.
 Hah. Don’t embarrass me. Maybe after all’s said and done, we can grab a drink together.
-Hah. Don’t embarrass me. Maybe after all’s said and done, we can grab a drink together.
+Hah. Num mi fais ficá sem jeito. Quem sabe, dispois qui isso tudo passá, a gente num vai bebê arguma coisa junto.
 You, me, Yez... or just you and me, if that’s your drift.
-You, me, Yez... or just you and me, if that’s your drift.
+Ocê, eu, a Yez... ou só ocê i eu, si é isso qui ocê quer.
 Just don’tcha go being one of those folks asking me to step on ‘em. Hah!
-Just don’tcha go being one of those folks asking me to step on ‘em. Hah!
+Só num seja uma dessas pessoa qui fica mi pidino pra pisá nocê, hein? Hah!
 You’re gonna need a li’l help to get to tomorrow, though.
-You’re gonna need a li’l help to get to tomorrow, though.
+Mas ocê vai precisá di uma ajudinha pra consiguí chegá no dia di amanhã.
 Take my Heatran. I don’t see myself fightin’ too many wars in my near future, and for anythin’ less my regulars will do well enough.
-Take my Heatran. I don’t see myself fightin’ too many wars in my near future, and for anythin’ less my regulars will do well enough.
+Pega o meu Heatran. Num acho qui vô lutá tantas guerras num futuro próximo, i, pra quarqué otra situação, os Pokémon qui eu costumo usá dão conta du recado.
 You, though? You oughta take anything you can get.
-You, though? You oughta take anything you can get.
+Mas ocê? Ocê tem qui aproveitá tudo qui pudé usá.
 Take good care of that damn thing, y’hear? We go way back.
-Take good care of that damn thing, y’hear? We go way back.
+Cuida direito dessa coisa, tá mi ouvino? A gente si conhece faz um tempão.
 And, besides, it’s a damn juggernaut that can wreak more carnage than a babyface like you can even imagine.
-And, besides, it’s a damn juggernaut that can wreak more carnage than a babyface like you can even imagine.
+I, além disso, ele é literarmente uma máquina di distruição qui pode causá muito mais distruição du qui um rostin di bebê igual o teu.
 Hah! I ain’t never been able to tell if you’re brave or stupid. In my experience, they ain’t much different.
-Hah! I ain’t never been able to tell if you’re brave or stupid. In my experience, they ain’t much different.
+Hah! Eu nunca soube dizê si ocê tem corage ou só uns parafuso a menos. Si bem qui, pela minha experiência, as duas coisa num tem tanta diferença.
 As you say, though. Ain’t gonna complain 'bout keepin’ an extra ace up my sleeve.
-As you say, though. Ain’t gonna complain 'bout keepin’ an extra ace up my sleeve.
+Mas por mim num tem probrema. Num vô reclamá di podê mantê uma carta a mais na minha manga.
 Well, I s’pose we oughta keep it brief, all things considered. You gotta go hunt that girl down, and I gotta go prep for either which way it ends.
-Well, I s’pose we oughta keep it brief, all things considered. You gotta go hunt that girl down, and I gotta go prep for either which way it ends.
+Bão, acho qui nóis tem qui mantê a prosa curta. Ocê tem qui í procurá aquela garota, i eu tenho qui mi prepará pra seja lá qual for o resurtado disso tudo.
 I’ll be seein’ her soon, one way or another. Probably won’t be too keen on seein’ me, but that’s friends for ya.
-I’ll be seein’ her soon, one way or another. Probably won’t be too keen on seein’ me, but that’s friends for ya.
+Eu vô vê ela em breve, di um jeito ou di otro. Provavermente ela num vai ficá tão feliz em mi vê, mas fais parte da amizade, num fais?
 Hey, \PN, I figure this comes as an awful surprise to you, but I got a secret.
-Hey, \PN, I figure this comes as an awful surprise to you, but I got a secret.
+Ei, \PN, acho qui isso vai sê uma surpresa terríver pr'ocê, mas eu tenho um segredo.
 Up until now, I’ve been workin’ with Yez, clandestine-like. Masked, causin’ havoc, fightin’ you. I ain’t proud of it, but it ain’t far from my usual.
-Up until now, I’ve been workin’ with Yez, clandestine-like. Masked, causin’ havoc, fightin’ you. I ain’t proud of it, but it ain’t far from my usual.
+Até agora, eu tava trabaiano com a Yez, de forma clandestina. Di máscara, causando furdunço, bataiando contra ocê. Num mi orgúio disso, mas num é tão diferente du qui eu faço normarmente.
 I’m a black ops gal born and raised, though I’m a mite more on the side of cut-and-burn than cloak-and- dagger.
-I’m a black ops gal born and raised, though I’m a mite more on the side of cut-and-burn than cloak-and- dagger.
+Sô uma garota di operações secretas, nasci i cresci ansim. Mas eu sô mais du tipo qui chega arrebentano com tudo ao invés di isperá.
 I ain’t 'bout to apologize. But, uh, Yez’d have me stoppin’ you, and I ain’t 'bout to play that game.
-I ain’t 'bout to apologize. But, uh, Yez’d have me stoppin’ you, and I ain’t 'bout to play that game.
+Num pretendo mi discurpá. Mas, hã, a Yez quiria qui eu ti impedisse, i eu num vô fazê isso nem lascano.
 She got other lackeys, good on her, but I ain't gonna be one of 'em.
-She got other lackeys, good on her, but I ain't gonna be one of 'em.
+Ela tem otros capanga, bom pra ela, mas eu num vô sê um deles.
 Go ruin her day, kid. I’ll see you around.
-Go ruin her day, kid. I’ll see you around.
+Vai lá istragá o dia dela, jovi. A gente si vê por aí.
 Hey, next time I see ya, drinks are on me. Call it my way of making up to you. Heh. So long, kid.
-Hey, next time I see ya, drinks are on me. Call it my way of making up to you. Heh. So long, kid.
+Ei! Da próxima vêis qui a gente si vê, as bebida são por minha conta. Pensa nisso como o meu jeito di ti compensá. Heh, té mais, jovi. 
 \PN, go ruin her day. I wish I was good enough to do it myself, but I just ain’t.
-\PN, go ruin her day. I wish I was good enough to do it myself, but I just ain’t.
+\Pn, vai lá istragá o dia dela. Eu quiria sê boa o bastante pra fazê isso eu mema, mas eu simplesmente num sô.
 You understand her well enough. She’ll listen to you, one way or the other.
-You understand her well enough. She’ll listen to you, one way or the other.
+Ocê entende ela bem o bastante. Ela vai ti iscutá, di um jeito ou di otro.
 And, uh, sorry. For makin’ this all ‘bout her. If things were any different, I’d love to chat ‘bout other things.
-And, uh, sorry. For makin’ this all ‘bout her. If things were any different, I’d love to chat ‘bout other things.
+I, hã, foi mal. Por fazê tudo girá em torno dela. Si as coisa fosse um cadin diferente, eu adoraria conversá sobre otros assunto.
 Maybe some day, yeah? I’ll see you around, I promise.
-Maybe some day, yeah? I’ll see you around, I promise.
+Talvez um dia, né? Ti vejo por aí, eu prometo.
 You come back and there’s still bars left in the world, drinks are on me, y’hear? See ya around, kid.
-You come back and there’s still bars left in the world, drinks are on me, y’hear? See ya around, kid.
+Si ocê voltá i ainda existirem bares nesse mundo, as bebida vão sê por minha conta, viu? Ti vejo por aí, jovi.
 A booklet emblazoned with the Team Chasm logo.
-A booklet emblazoned with the Team Chasm logo.
+Um folheto estampado com a logo da Equipe Chasm.
 ...Your phone is ringing.
-...Your phone is ringing.
+...Alguém ligou para mim.
 It’s... your mother. It’s Mavis. Pick up?
-It’s... your mother. It’s Mavis. Pick up?
+É... a sua mãe. É a Mavis. Atender?
 Hey, \PN? I’ve been trying to call you for hours!
-Hey, \PN? I’ve been trying to call you for hours!
+Ei, \PN? Estou tentando te ligar fazem horas!
 Congratulations! You decimated Zain in the tournament, and my boots on the ground are telling me that you’ve done some extracurriculars.
-Congratulations! You decimated Zain in the tournament, and my boots on the ground are telling me that you’ve done some extracurriculars.
+Meus parabéns! Você demoliu o Zain no torneio, e um passarinho me contou que você fez algumas atividades extracurriculares, também.
 Saved the region, I hear? Very impressive, \PN. You shattered my wildest expectations.
-Saved the region, I hear? Very impressive, \PN. You shattered my wildest expectations.
+Ouvi dizer que você salvou a região? Muito impressionante, \PN. Você superou minhas expectativas mais favoráveis.
 Now, I haven’t been able to get in contact with Zain, but to be honest, after that showing...? I’m not sure we have much to talk about right now.
-Now, I haven’t been able to get in contact with Zain, but to be honest, after that showing...? I’m not sure we have much to talk about right now.
+Sabe, não consegui entrar em contato com o Zain. Mas, para ser honesta, depois daquele papelão...? Acho que não temos muito sobre o que conversar no momento.
 Ignore him, though. He’s just moping because he couldn’t beat you. To be honest, I never thought he could.
-Ignore him, though. He’s just moping because he couldn’t beat you. To be honest, I never thought he could.
+Não ligue para ele. Ele está fazendo birra porque não pôde te derrotar. Para ser sincera, nunca achei que ele fosse capaz.
 Today’s about you. Aww, honey, you did so well! I can get a private flight scheduled to get you back home ASAP. I’ve got big plans for you.
-Today’s about you. Aww, honey, you did so well! I can get a private flight scheduled to get you back home ASAP. I’ve got big plans for you.
+Mas hoje é sobre você. Ahh, meu amor, você se saiu tão bem! Posso agendar um vôo privado para te trazer de volta para casa o quanto antes. Tenho grandes planos para você.
 You are my number one asset right now, and I want to show you the vacation you deserve. Business can wait – but there will be business.
-You are my number one asset right now, and I want to show you the vacation you deserve. Business can wait – but there will be business.
+Você é meu ativo mais valioso no momento, e eu quero te dar as férias que merece. Os negócios podem esperar – mas haverão negócios.
 With your skills and my influence, I’ll secure you an exceedingly comfortable position within the company.
-With your skills and my influence, I’ll secure you an exceedingly comfortable position within the company.
+Com a sua habilidade e a minha influência, poderei garantir uma posição extremamente confortável para você dentro da empresa.
 So, what date works for you to come home?
-So, what date works for you to come home?
+E então? Quando você pode voltar para casa?
 Tomorrow morning? Or do you want to sleep in? We’ll make it tomorrow evening, just in case.
-Tomorrow morning? Or do you want to sleep in? We’ll make it tomorrow evening, just in case.
+Amanhã de manhã? Ou você quer dormir um pouco mais? Vou agendar para amanhã à noite, só para garantir.
 You – you what? Excuse me? Is there some kind of arrangement I don’t know about?
-You – you what? Excuse me? Is there some kind of arrangement I don’t know about?
+Você – você o quê? O que você disse? Há algum tipo de acordo do qual eu não fiquei sabendo?
 Are you – are you eloping? Have you been offered a job there? You do understand what –
-Are you – are you eloping? Have you been offered a job there? You do understand what –
+Você está – você está fugindo? Te ofereceram um emprego por aí? Você entende que –
 Oh, good. I’ll start making plans for our vacation immediately.
-Oh, good. I’ll start making plans for our vacation immediately.
+Ah, ótimo. Começarei a planejar nossas férias imediatamente.
 You’ve worked so hard and...
-You’ve worked so hard and...
+Você trabalhou tão duro e...
 Mavis continues on for a few minutes before she lets you go.
-Mavis continues on for a few minutes before she lets you go.
+Mavis continua a falar por alguns minutos antes de desligar.
 She says she loves you, and goodbye, and she’ll see you again soon.
-She says she loves you, and goodbye, and she’ll see you again soon.
+Ela disse que te ama, deu tchau e que te verá em breve.
 You’ll tell her that a certain someone said hi when you meet her next.
-You’ll tell her that a certain someone said hi when you meet her next.
+Você vai dizê-la que um certo alguém disse "oi" na próxima vez que a encontrar.
 You’ll be her second-in-command and second-to-last.
-You’ll be her second-in-command and second-to-last.
+Você será o braço-direito dela, e o esquerdo também.
 ...You thought it’d make you feel warmer.
-...You thought it’d make you feel warmer.
+...Você pensou que isso te faria se sentir mais contente.
 You’ve never not picked up for your mother before.
-You’ve never not picked up for your mother before.
+Você nunca rejeitou uma ligação da sua mãe antes.
 It’s Mavis. You have to answer.
-It’s Mavis. You have to answer.
+É a Mavis. Você tem que atender, não tem?
 ...No, you don’t.
-...No, you don’t.
+...Não, não tem.
 Thanks for completing Pokemon Tectonic!
-Thanks for completing Pokemon Tectonic!
+Agradecemos por completar Pokémon Tectonic!
 Please consider filling out the Playtest Survey that is linked on the main menu.
-Please consider filling out the Playtest Survey that is linked on the main menu.
+Por favor, considere preencher a Enquete Para Jogadores disponível no Menu Principal.
 Your feedback helps a lot to continue to improve the game.
-Your feedback helps a lot to continue to improve the game.
+Seu feedback nos ajuda muito a continuar melhorando o jogo.
 You? I... I remember... outside of Novo Town.
-You? I... I remember... outside of Novo Town.
+Você? Eu... eu me lembro... na saída da Cidade Nova.
 You aren’t – I mean, you are – it doesn’t matter.
-You aren’t – I mean, you are – it doesn’t matter.
+Você não é – quer dizer, você é – não importa.
 You’re here. I’m here. I have more Pokémon to train. A duel? Doubles.
-You’re here. I’m here. I have more Pokémon to train. A duel? Doubles.
+Você está aqui. Eu estou aqui. Tenho mais Pokémon para treinar. Duelo? Em duplas.
 W-well, I could ask you the same thing. Can we start?
-W-well, I could ask you the same thing. Can we start?
+B-bom, eu pederia te perguntar o mesmo. Dá pra gente começar?
 Then go! Don’t bother me and then not even – whatever.
-Then go! Don’t bother me and then not even – whatever.
+Então sai daqui! Não vem me incomodar para depois nem sequer – ah, tanto faz.
 But you’re not getting past me without a duel.
-But you’re not getting past me without a duel.
+Mas você não vai passar por mim sem um duelo.
 Good. OK. No more talking. Just... this.
-Good. OK. No more talking. Just... this.
+Ótimo. Ok. Nada de conversas. Só... isto.
 That was -- you’re... yeah, you are, aren’t you?
-That was -- you’re... yeah, you are, aren’t you?
+Isso foi – você é... é, você é, não é?
 If you’re looking deeper in the caves, then I -- I mean, if you don’t mind, may I come along?
-If you’re looking deeper in the caves, then I -- I mean, if you don’t mind, may I come along?
+Se você pretende ir mais a fundo nas cavernas, então eu – quer dizer, se você não se importar, posso ir junto?
 I have healing items for the both of us. It’s dangerous and we -- I’d like to talk. And that’s... that’s not very common for me.
-I have healing items for the both of us. It’s dangerous and we -- I’d like to talk. And that’s...  that’s not very common for me.
+Tenho itens de cura para nós. É perigoso e a gente – eu quero conversar. E isso é... isso não é tão comum para mim.
 So? I’m not moving until I get a double battle out of you.
-So? I’m not moving until I get a double battle out of you.
+E então? Eu não vou sair daqui até conseguir uma batalha em duplas contra você.
 I need to... oh, just fight me already!
-I need to... oh, just fight me already!
+Eu preciso... ah, só batalha comigo de uma vez!
 That was – you’re... yeah, you are, aren’t you?
-That was – you’re... yeah, you are, aren’t you?
+Isso foi – você é... é, você é, não é?
 If you’re looking deeper in the caves, then I – I mean, if you don’t mind, may I come along?
-If you’re looking deeper in the caves, then I – I mean, if you don’t mind, may I come along?
+Se você pretende ir mais a fundo nas cavernas, então eu – quer dizer, se você não se importar, posso ir junto?
 Ah, you’re back. I, uh, don’t have much to do yet.
-Ah, you’re back. I, uh, don’t have much to do yet.
+Ah, você voltou. Eu, hã, ainda não tenho muito a fazer.
 And we still haven’t finished our talk.
-And we still haven’t finished our talk.
+E a gente ainda não terminou de conversar.
 Some loose paper displaying the LuxTech logo.
-Some loose paper displaying the LuxTech logo.
+Um pedaço solto de papel com a logo da LuxTech.
 Leaving through -- oh. You -- you’re looking for something down here.
 Saindo por -- ah. Você -- você está procurando algo aqui embaixo.
 Come back and, uh, I’ll still be... around.
 Volte aqui e, hã, ainda estarei... por perto.
 So you lead with \pfp, hmm?
-So you lead with \pfp, hmm?
+Então você começou a batalha com \pfp, hmm?
 Tell me – would you tell me about them?
-Tell me – would you tell me about them?
+Você pode – você pode me contar um pouco mais a respeito desse seu Pokémon?
 Good, good. You seem to be good friends.
-Good, good. You seem to be good friends.
+Que bom, que bom. Vocês parecem ter um laço muito forte.
 My Togekiss, Artemisia, has been mine since I was – oh, sorry. I shouldn’t... let’s continue.
-My Togekiss, Artemisia, has been mine since I was – oh, sorry. I shouldn’t... let’s continue.
+Minha Togekiss, a Artemisia, esteve comigo desde quando eu tinha – ah, desculpa. Eu não deveria... vamos continuar.
 Oh, is that so? Well, maybe it’ll grow.
-Oh, is that so? Well, maybe it’ll grow.
+Ah, é mesmo? Bom, talvez acabe ficando mais forte.
 My Togekiss, Artemisia, used to be a liability, but she became my most trusted – excuse me.
-My Togekiss, Artemisia, used to be a liability, but she became my most trusted – excuse me.
+Minha Togekiss, a Artemisia, costumava ser uma grande responsabilidade, mas ela acabou se tornando a minha companheira mais – desculpa.
 I’m – why am I – whatever. Let’s keep moving.
-I’m – why am I – whatever. Let’s keep moving.
+Eu só – por que é que eu – esquece. Vamos continuar andando.
 I’m glad you found them, then.
-I’m glad you found them, then.
+Ah, que bom que vocês se encontraram, então.
 The only reason I have Artemisia, my Togekiss, is a story about a Togekiss from my childhood.
-The only reason I have Artemisia, my Togekiss, is a story about a Togekiss from my childhood.
+O único motivo pelo qual eu tenho a Artemisia, a minha Togekiss, é uma história sobre uma Togekiss da minha infância.
 I’ve loved – sorry. I’m getting carried away – let’s continue.
-I’ve loved – sorry. I’m getting carried away – let’s continue.
+Eu amava – desculpa. Estou me deixando levar – vamos continuar.
 Hah, well, I know what that’s like.
-Hah, well, I know what that’s like.
+Hah, bom, eu sei como é.
 I rarely get to use my true team – my, uh, friends give me teams to train.
-I rarely get to use my true team – my, uh, friends give me teams to train.
+Eu raramente consigo usar a minha equipe de verdade – meus, hã, amigos me dão equipes para treinar.
 My Togekiss, Artemisia, gets used more for flying than – oh, I’m – excuse me. Let’s keep moving.
-My Togekiss, Artemisia, gets used more for flying than – oh, I’m – excuse me. Let’s keep moving.
+A minha Togekiss, Artemisia, me serve mais para voar do que para – ah, me – me desculpa. Vamos continuar andando.
 Another avatar... so strange. They aren’t spirits – not like Ghost-types.
-Another avatar... so strange. They aren’t spirits – not like Ghost-types.
+Outro avatar... que estranho. Eles não são espíritos – pelo menos, não como os tipos Fantasma.
 I’ve never found an avatar of a man-made Pokémon, but there are avatars of fossil Pokémon.
-I’ve never found an avatar of a man-made Pokémon, but there are avatars of fossil Pokémon.
+Nunca encontrei um avatar de um Pokémon artificial, mas existem avatares de Pokémon fósseis.
 Almost as if... hmm.
-Almost as if... hmm.
+É quase como se... hmm.
 What do you think they are?
-What do you think they are?
+O que você acha que eles são?
 Oh – uh, I’m sorry, I’m not used to getting responses.
-Oh – uh, I’m sorry, I’m not used to getting responses.
+Ah – hã, me desculpa, eu não estou acostumada a receber respostas.
 I mostly talk to Pokémon.
-I mostly talk to Pokémon.
+Eu costumo conversar só com Pokémon.
 Please excuse my rambling, I – but you’re right. Nobody knows.
-Please excuse my rambling, I – but you’re right.  Nobody knows.
+Por favor, me desculpa pela minha divagação, eu – mas você tem razão. Ninguém sabe.
 Oh – I suppose – sorry, I’m used to talking to Pokémon.
-Oh – I suppose – sorry, I’m used to talking to Pokémon.
+Ah – é, suponho que sim – desculpa, eu costumo conversar só com Pokémon.
 I’m not used to my rambling being – I mean, I’m sorry.
-I’m not used to my rambling being – I mean, I’m sorry.
+Não estou acostumada a que minhas divagações sejam – quer dizer, desculpa.
 You said illusions? And yet they... hmm...
-You said illusions? And yet they... hmm...
+Ilusões, você disse? Mesmo assim, eles... hmm...
 Oh – you – I’m sorry, excuse my ramblings. I usually talk to, um, Pokémon.
-Oh – you – I’m sorry, excuse my ramblings. I usually talk to, um, Pokémon.
+Ah – você – me desculpa, perdão pelos meus devaneios. Eu estou acostumada a conversar só com, hã, Pokémon.
 And they don’t – I mean – ignore me.
-And they don’t – I mean – ignore me.
+E eles não costumam – quer dizer – esquece.
 But you have a good hypothesis, I think. Except... hmm...
-But you have a good hypothesis, I think. Except...  hmm...
+Mas você tem uma boa hipótese, eu acho. Exceto que... hmm...
 Oh – I didn’t – sorry. Excuse me, I forgot that you – I mean, I’m used to talking to Pokémon.
-Oh – I didn’t – sorry. Excuse me, I forgot that you – I mean, I’m used to talking to Pokémon.
+Ah – eu não queria – desculpa. Perdão, eu esqueci que você – quer dizer, eu estou acostumada a conversar só com Pokémon.
 I’m – I’m not used to… whatever. Forget I said anything.
-I’m – I’m not used to… whatever. Forget I said anything.
+Eu não – eu não estou acostumada a… esquece. Esquece tudo o que eu disse.
 Were you down here for this – whatever all this is?
-Were you down here for this – whatever all this is?
+Você veio aqui embaixo por causa disto – seja lá o que isto for?
 That Linoone dragged it down here.
-That Linoone dragged it down here.
+Aquele Linoone arrastou isso aqui para baixo.
 Even if you weren’t… it’s valuable. Trust me.
-Even if you weren’t… it’s valuable. Trust me.
+Mesmo que não tenha vindo… é valioso. Confia em mim.
 Barter and blackmail are Makya’s currencies.
-Barter and blackmail are Makya’s currencies.
+Negociação e chantagem são as moedas de Makya.
 And this <imp>Chasm keycard</imp> – I haven’t – it’s been a long time.
-And this <imp>Chasm keycard</imp> – I haven’t – it’s been a long time.
+E esse <imp>cartão de acesso Chasm</imp> – faz um tempo que – faz um tempo que não vejo um desses.
 Take it. I don’t need it, and Helena won’t miss it.
-Take it. I don’t need it, and Helena won’t miss it.
+Fica com ele. Não preciso dele, e a Helena não vai sentir a falta.
 It’ll get you into some <imp>dangerous places</imp>.
-It’ll get you into some <imp>dangerous places</imp>.
+Ele vai te levar a alguns <imp>lugares bem perigosos</imp>.
 I used to – oh.
-I used to – oh.
+Eu costumava – ah.
 Oh. Oh, I just – I – I’m sorry. I shouldn’t be imposing upon you like this.
-Oh. Oh, I just – I – I’m sorry. I shouldn’t be imposing upon you like this.
+Ah. Ah, eu só – eu – me desculpa. Eu não deveria estar mandando em você desse jeito.
 I’ve been stalking you – I just – my name’s <imp>Yezera</imp>.
-I’ve been stalking you – I just – my name’s <imp>Yezera</imp>.
+Tenho te seguido e observado – eu só... é só que – meu nome é <imp>Yezera</imp>.
 Yours?
-Yours?
+E o seu?
 Well, \PN, you... you’re easy to talk to.
-Well, \PN, you... you’re easy to talk to.
+Bom, \PN, você... é fácil de conversar com você.
 Almost like a Pokémon, and I just – I’ve never found someone… I’m sorry.
-Almost like a Pokémon, and I just – I’ve never found someone… I’m sorry.
+É quase como um Pokémon, e é só que eu – eu nunca encontrei alguém… desculpa.
 I just keep talking and – I should go. I need to go.
-I just keep talking and – I should go. I need to go.
+Eu falo demais e – eu tenho que ir. Eu preciso ir.
 Oh – I mean, yes, that’s... I’m sorry. I’m a stranger, I shouldn’t’ve – I’ll go.
-Oh – I mean, yes, that’s... I’m sorry. I’m a stranger, I shouldn’t’ve – I’ll go.
+Ah – quer dizer, sim, isso é uma pergunta um tanto… me desculpa. Sou uma desconhecida, eu não deveria estar – já estou saindo.
 But thank you.
-But thank you.
+Mas obrigada.
 I – I haven’t talked to someone in... a little while, and you’re… I don’t know why but you’re easy to – I’m sorry.
- I – I haven’t talked to someone in... a little while, and you’re… I don’t know why but you’re easy to – I’m sorry.
+Eu não converso com alguém já faz… algum tempo, e você é… eu não sei, mas você é fácil de – me desculpa.
 I should go.
-I should go.
+Eu deveria ir.
 I know.
-I know.
+Eu sei.
 So now what?
-So now what?
+E agora?
 You like me?
-You like me?
+Você gosta de mim?
 Fine.
-Fine.
+Que seja.
 My pleasure.
-My pleasure.
+Com prazer.
 It should be you.
-It should be you.
+Deveria ser você.
 Just a moment.
-Just a moment.
+Me dá um minuto.
 Let's go.
-Let's go.
+Vamos.
 Nope.
-Nope.
+Não tem.
 Thanks.
-Thanks.
+Valeu.
 Help me.
-Help me.
+Me ajuda.
 I like you too.
-I like you too.
+Também gosto de você.
 Take Heatran.
-Take Heatran.
+Pegar Heatran.
 Refuse Heatran forever.
-Refuse Heatran forever.
+Recusar Heatran para sempre.
 Pick up.
-Pick up.
+Atender.
 Don't pick up.
-Don't pick up.
+Não atender.
 I'm not coming home.
-I'm not coming home.
+Não vou voltar para casa.
 That sounds nice.
-That sounds nice.
+Por mim, tudo bem.
 What are you doing here?
-What are you doing here?
+O que você tá fazendo aqui?
 Not now.
-Not now.
+Agora não.
 OK.
-OK.
+Ok.
 It's reliable.
-It's reliable.
+É confiável.
 It's lackluster.
-It's lackluster.
+Deixa a desejar.
 It's my favorite.
-It's my favorite.
+Meu Pokémon favorito.
 I'm just training it.
-I'm just training it.
+Está só em treinamento.
 I don't know.
-I don't know.
+Sei lá.
 Illusions.
-Illusions.
+Ilusões.
 Myths made real.
-Myths made real.
+Mitos tornados reais.
 I don't care.
-I don't care.
+Não ligo.
 Tell her.
-Tell her.
+Contar para ela.
 Don't tell her.
-Don't tell her.
+Não contar para ela.
 [Map121]
 My mom told me not to come up here, but I really wanted to see what it was like to pee off the side of a mountain.
 My mom told me not to come up here, but I really wanted to see what it was like to pee off the side of a mountain.
