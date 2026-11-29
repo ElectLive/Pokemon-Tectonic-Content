@@ -7664,11 +7664,11 @@ Ah, num fica aí achano qui é uma quedinha. Ocê só acontece di tê um monte d
 Ain’t 'bout to change what we gotta do. One of us gotta go down there.
 Mas isso num vai mudá u qui nóis vai tê qui fazê. Um di nóis vai tê qui descê lá.
 I’m her friend. You’re her... well, you’re a lotta things.
-Eu sou amiga dela. Ocê... bem, ocê é um mundaréu di coisa.
+Eu sô amiga dela. Ocê... bem, ocê é um mundaréu di coisa.
 I figure you got a better chance of beating her than I do, but I gotta double-check.
 Eu acho qui ocê tem uma chance mió di derrotá ela du qui eu tenho, mas eu ainda quero tê certeza.
 Aw, who am I kiddin’? I’m nervous, kid. I ain’t got the guts to face her and tell her what needs sayin’.
-Ah, quem qui eu tô enganano? Eu tô nervosa, jóvi. Eu num tenho corage di encará ela i colocá as carta sobre a mesa.
+Ah, quem qui eu tô enganano? Eu tô nervosa, \PN. Eu num tenho corage di encará ela i colocá as carta na a mesa.
 So c’mon. Gimme an excuse to give up.
 Intão, pur favô, mi dá uma discurpa pra disistí.
 Figured if there was one thing ya could do, it’d be this.
@@ -7714,7 +7714,7 @@ Mas ocê? Ocê tem qui aproveitá tudo qui pudé usá.
 Take good care of that damn thing, y’hear? We go way back.
 Cuida direito dessa coisa, tá mi ouvino? A gente si conhece faz um tempão.
 And, besides, it’s a damn juggernaut that can wreak more carnage than a babyface like you can even imagine.
-I, além disso, ele é literarmente uma máquina di distruição qui pode causá muito mais distruição du qui um rostin di bebê igual o teu.
+I, além disso, ele é literarmente uma máquina di distruição qui pode causá muito mais istrago du qui um rostin di bebê igual o teu.
 Hah! I ain’t never been able to tell if you’re brave or stupid. In my experience, they ain’t much different.
 Hah! Eu nunca soube dizê si ocê tem corage ou só uns parafuso a menos. Si bem qui, pela minha experiência, as duas coisa num tem tanta diferença.
 As you say, though. Ain’t gonna complain 'bout keepin’ an extra ace up my sleeve.
@@ -7746,7 +7746,7 @@ I, hã, foi mal. Por fazê tudo girá em torno dela. Si as coisa fosse um cadin 
 Maybe some day, yeah? I’ll see you around, I promise.
 Talvez um dia, né? Ti vejo por aí, eu prometo.
 You come back and there’s still bars left in the world, drinks are on me, y’hear? See ya around, kid.
-Si ocê voltá i ainda existirem bares nesse mundo, as bebida vão sê por minha conta, viu? Ti vejo por aí, jovi.
+Si ocê voltá i ainda tivé uns bar nesse mundo, as bebida vão sê por minha conta, viu? Ti vejo por aí, jovi.
 A booklet emblazoned with the Team Chasm logo.
 Um folheto estampado com a logo da Equipe Chasm.
 ...Your phone is ringing.
@@ -7960,7 +7960,7 @@ Também gosto de você.
 Take Heatran.
 Pegar Heatran.
 Refuse Heatran forever.
-Recusar Heatran para sempre.
+Recusá-lo para sempre.
 Pick up.
 Atender.
 Don't pick up.
