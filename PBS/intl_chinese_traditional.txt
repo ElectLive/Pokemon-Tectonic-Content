@@ -2330,10 +2330,10 @@ Let's.
 來吧
 [Map22]
 [Map23]
-I see you! I CAN be stink bombed or fooled with stealth spray.
-I see you! I CAN be stink bombed or fooled with stealth spray.
 Dialogue here.
 在此停下。
+\ml[TestImage]I see you! I CAN be stink bombed or fooled with stealth spray.
+\ml[TestImage]I see you! I CAN be stink bombed or fooled with stealth spray.
 I see you! I CANNOT be stink bombed or fooled with stealth spray.
 I see you! I CANNOT be stink bombed or fooled with stealth spray.
 Your Pokemon are now healed.
@@ -3545,40 +3545,28 @@ Yes
 No
 沒有
 [Map38]
+Okay, now just to dig the moat!
+現在該挖護城河了！
+They beat us, sis...
+妹妹，我們輸了....
 It’s Michi, Jovan’s Tropius. She seems to be hiding behind him.
 那是米奇，約凡的熱帶龍。她似乎藏在他的身後。
 It’s strange to see such a large creature look so worried.
 看到這麼大的生物看起來如此擔憂，真是奇怪。
-Okay, now just to dig the moat!
-現在該挖護城河了！
-They beat us, sis....
-They beat us, sis....
 East: Casaba Villa
 東：甜瓜度假區
-Didn't see me comin' did ya!?
-你沒看到我在這裡，對吧？
-You won't see me goin' will ya?
-我不會再讓你發現的！
-I'll see you again. You won't see me!
-我會瞧瞧地接近你，在你發現我之前！
 I see some prize money on the horizon!
 喲，這不是行走的零花錢嘛！
 You know what? I'd best be spending me money instead of losin' it!
 早知道我就把錢花掉了，現在都便宜了你！
 Well, there goes me shore leave money.
 完了，休假資金沒了。
-I developed a multi-hit attack during Lambert's self-defense course.
-我在蘭伯特的防身術課堂上，學會了多重攻擊。
-I don't get much chance to battle, though.
-不過我根本沒什麼用上的機會。
-Would you allow me the chance to teach my Multi Strike attack to your Pokemon?
-需要我將多重攻擊教給你的某隻精靈嗎？
-It should be simple enough for many Pokemon.
-It should be simple enough for many Pokemon.
-Ah, excellent!
-啊，太好了!
-Ah, pardon my indulgence in even asking.
-啊，打擾了。
+Didn't see me comin' did ya!?
+你沒看到我在這裡，對吧？
+You won't see me goin' will ya?
+我不會再讓你發現的！
+I'll see you again. You won't see me!
+我會瞧瞧地接近你，在你發現我之前！
 You've checked the documents and returned! Will you accept the mind-reading Yungoos for a mere $3000?
 You've checked the documents and returned! Will you accept the mind-reading Yungoos for a mere $3000?
 Having trouble predicting your opponent's moves, my child?
@@ -3601,6 +3589,18 @@ Now, time to go treat myself to a salon day.
 Now, time to go treat myself to a salon day.
 Make some more money and check your MasterDex! This is well worth it.
 Make some more money and check your MasterDex!  This is well worth it.
+I developed a multi-hit attack during Lambert's self-defense course.
+我在蘭伯特的防身術課堂上，學會了多重攻擊。
+I don't get much chance to battle, though.
+不過我根本沒什麼用上的機會。
+Would you allow me the chance to teach my Multi Strike attack to your Pokemon?
+需要我將多重攻擊教給你的某隻精靈嗎？
+It should be simple enough for many Pokemon.
+It should be simple enough for many Pokemon.
+Ah, excellent!
+啊，太好了!
+Ah, pardon my indulgence in even asking.
+啊，打擾了。
 Wait a minute sis! This loser doesn't even have two pokemon!
 等下妹妹！這個菜雞連兩隻精靈都沒有！
 Really? Teeheehee, get lost, loser.
@@ -3613,34 +3613,32 @@ I'm gonna go tell on you!
 我要告訴你媽媽！
 Our older brother will beat you up!
 我們會讓大哥來揍你的！
-They beat us, sis...
-妹妹，我們輸了....
 Waaaaaah!
 哇啊啊啊！
-Hey! Hey!
-Hey! Hey!
-Look at this cool Sentret! It's so so fast!
-Look at this cool Sentret! It's so so fast!
-It's so fast that when it KOs something, it can switch out before another Pokémon comes in!
-It's so fast that when it KOs something, it can switch out before another Pokémon comes in!
-I'll give you the Sentret for uh, $3000. I need a LOT of ice cream.
-I'll give you the Sentret for uh, $3000. I need a LOT of ice cream.
-But...ice cream...
-But...ice cream...
-Go, Sentret! Super speed!
-Go, Sentret! Super speed!
-Hooray! Time to get ice cream!
-Hooray! Time to get ice cream!
-That's not enough! I need way more ice cream than you could afford!
-That's not enough! I need way more ice cream than you could afford!
-WHAT???
-WHAT???
-Why did nobody tell me the shop is closed??
-Why did nobody tell me the shop is closed??
-Aww...
-Aww...
 This is gonna be the best castle ever!
 它會是最好的城堡!
+Hey! Hey!
+Hey! Hey!
+Look at this cool Sentret! It's so so fast!
+Look at this cool Sentret! It's so so fast!
+It's so fast that when it KOs something, it can switch out before another Pokémon comes in!
+It's so fast that when it KOs something, it can switch out before another Pokémon comes in!
+I'll give you the Sentret for uh, $3000. I need a LOT of ice cream.
+I'll give you the Sentret for uh, $3000. I need a LOT of ice cream.
+But...ice cream...
+But...ice cream...
+Go, Sentret! Super speed!
+Go, Sentret! Super speed!
+Hooray! Time to get ice cream!
+Hooray! Time to get ice cream!
+That's not enough! I need way more ice cream than you could afford!
+That's not enough! I need way more ice cream than you could afford!
+WHAT???
+WHAT???
+Why did nobody tell me the shop is closed??
+Why did nobody tell me the shop is closed??
+Aww...
+Aww...
 I burnth my thongue...
 咬到舌頭了...
 You're theriothly too good!
@@ -3731,14 +3729,12 @@ Either way, I’m <i>lichen</i> this idea already!
 Either way, I’m <i>lichen</i> this idea already!
 See you there.
 See you there.
-<i>Sniff sniff</i>
-<i>嗅嗅嗅</i>
-I can smell energy on you! We must battle!
-我能聞到你身上的能量！來戰吧！
-The stench of defeat!
-失敗的惡臭！
-Smell ya later!
-願再聞其詳！
+Wow, you found me again!
+哇，你又找到我了！
+A loss is a loss, I guess I owe you that second TM now.
+輸了就是輸了，這個技能機也給你了。
+I'll head back to town now. That was a fun game. I'm pretty worked up, hehe.
+真好玩！嘿嘿！不過現在我要回去了，今天好開心！
 You know, I fancy myself quite the battler! Care to see?
 我覺得自己還是很擅長對戰的！要不要見識一下？
 You... You're quite the battler...\wt[20]
@@ -3747,12 +3743,18 @@ I-I'm going to leave now.
 我...我得走了。
 You, defeat me? My goodness!
 這...怎麼可能？我...輸了？
-Wow, you found me again!
-哇，你又找到我了！
-A loss is a loss, I guess I owe you that second TM now.
-輸了就是輸了，這個技能機也給你了。
-I'll head back to town now. That was a fun game. I'm pretty worked up, hehe.
-真好玩！嘿嘿！不過現在我要回去了，今天好開心！
+<i>Sniff sniff</i>
+<i>嗅嗅嗅</i>
+I can smell energy on you! We must battle!
+我能聞到你身上的能量！來戰吧！
+The stench of defeat!
+失敗的惡臭！
+Smell ya later!
+願再聞其詳！
+I’m itching to get some more play with this team.
+I’m itching to get some more play with this team.
+Finally using held items again! It’s refreshing.
+Finally using held items again! It’s refreshing.
 Wow, you got here fast!
 哇，你來得真快！
 Freakishly fast. How many trainers did you beat on your way here...?
@@ -3779,18 +3781,14 @@ Maybe we’ll see each other there.
 也許我們會在那裡見面。
 Until then, best of luck against Lambert!
 直到那時，祝你對抗蘭伯特好運！
-I’m itching to get some more play with this team.
-I’m itching to get some more play with this team.
-Finally using held items again! It’s refreshing.
-Finally using held items again! It’s refreshing.
+No way.
+No way.
+Seems legit.
+Seems legit.
 Yes
 學
 No
 不學
-No way.
-No way.
-Seems legit.
-Seems legit.
 Nah.
 Nah.
 Yeah.
@@ -4550,6 +4548,11 @@ Ya shouldn't be able to do that, kiddo.
 你不該那麼做，孩子。
 Move on along now. We'll be back soon enough.
 現在繼續前進吧，我們很快就會回來的。
+East: Novo Town
+東：望新鎮
+North-West: Repora Forest
+西北：枯槁森林
+South-West: Barren Crater
 西南：荒莽火山
 Does that girl over there have a Johtoan Furret? I've never seen one myself, only the ones here in Makya.
 那邊那個女孩是不是有一隻成都地區的大尾立？我之前只見過馬凱亞的那種。
@@ -4561,8 +4564,14 @@ I wonder if Johtoan Furrets are sought after...
 不知道成都的大尾立是不是搶手貨...
 I bet Johtoan Furrets are worth quite a pretty penny here in Makya...
 我敢打賭，成都大尾立在馬凱亞肯定很值錢...
+The nature of Makya is so enduring! It's so charming how undeveloped everything is!
+馬凱亞的自然風光經久不衰，是如此迷人！
+What a lovely encounter with a local! Novo was so quaint, but I must go see Prizca!
+我喜歡與這裡人們的邂逅！喜歡望新鎮的古色古香，接下來一定要去宏禮市看看！
 And Makyan battling is so fierce! It must be in such a rough and tumble region.
 在馬凱亞這樣一個地形複雜的地方，連戰鬥都變得更加激烈了。
+You know, I heard that this region doesn't even have a proper GTS network! How do trainers manage?!
+你知道嗎，這個地區，連GTS那種網絡系統都沒有，他們是怎麼管理訓練師的？
 Velenz is still dealing with its avatar problem.
 夜幽市的化身問題依舊嚴重。
 I even had to leave because of all the chaos.
@@ -4577,6 +4586,16 @@ Dang, you sunk my team...
 啊，我的隊伍被打敗了...
 ...just like how my house sunk into the swamp...
 ...就像我那沉入沼澤的家一樣...
+I'm here to report on Trainer readiness for the Avatar Crisis. Care to show a demonstration?
+我是一名記者，前來報道訓練師們應對化身危機的準備情況。你能不能給我們演示一下？
+Off the record, there might be a party happening soon at the old research station in the Barren Crater. Maybe I'll see you there?
+順便說一句，荒莽火山的舊研究站很快會舉辦一場聚會，說不定我們能在那裡見面？
+I think I've some nice stuff from that. A sound bite might have been nice though...
+我在這裡收集了不少信息，如果能剪出一個片子就好了...
+Reporting on battles is a lot more interesting than my assigned task.
+報道戰鬥比我的任務有趣多了。
+Deforestation concerns due to some dirt path? The road's almost a decade old at this point...
+這條路已經有十年曆史了...更之前，這裡還是一整片森林。
 I love my little Linoone. I hope nothing bad ever happens to it.
 我喜歡我的直衝熊，我希望我們能永遠在一起。
 Oh well, a loss in a battle is nothing new. Thankfully no life-altering trauma is headed my way! Let's go travel down some dark alleys Linoone!
@@ -4593,12 +4612,16 @@ Hah! I haven't fought a challenger like you since the Chasm days. G'luck, friend
 哈，自裂隙時代結束後，我還沒遇到過你這樣的對手呢，祝你好運，朋友。
 I figure if I stand right here, I can see most of the challengers heading for Rafael. Works like a charm.
 我覺得只要站在這裡，就能看到很多去找拉斐爾的挑戰者。
-The berry plant is growing.
-樹果還在生長中。
 CAUTION: The route is considered dangerous!
 警告：這個區域很危險！
 Turn back if you have less than 3 badges.
 如果你沒有三枚或更多徽章，請原路返回。
+The berry plant is growing.
+樹果還在生長中。
+Talking to me like this does demonstrate rather unusual abilities...
+像這樣跟我說話確實展示了你的不一般...
+Will you cease bothering me? I'm trying to massage this data into significance.
+你能不能別煩我了？我正在整理數據！
 A'right, sit still for the nice lady and let 'er do 'er job.
 好吧，能不能給這位女士，提供一點她需要的數據。
 We need live-fire data on the apparent surplus of experienced trainers in this quadrant of Makya.
@@ -4617,10 +4640,6 @@ Ya did good, kiddo. We'll be back to conduct more tests.
 做的很好，孩子，我們之後會來做更多測試的。
 Y'know how them folks get about their sample sizes.
 你也想知道最後的結論對吧。
-Talking to me like this does demonstrate rather unusual abilities...
-像這樣跟我說話確實展示了你的不一般...
-Will you cease bothering me? I'm trying to massage this data into significance.
-你能不能別煩我了？我正在整理數據！
 [Map54]
 A male and female TV host are all smiles as they take a walkthrough of a historic Prizca East house for sale.
 一男一女兩位主持人笑容滿面地參觀了東宏禮市一棟歷史悠久的待售房屋。
@@ -10465,8 +10484,8 @@ Leaders: Bence, Zoé
 館主：本斯，佐伊
 Two birds for every stone.
 一石二鳥。
-Bence and Zoé.... Zence.... Boé....
-Bence and Zoé.... Zence.... Boé....
+Bence and Zoé... Zence... Boé...
+Bence and Zoé... Zence... Boé...
 Oh, forgive me, the thought of taking on two gym leaders at the same time is stressing me out a little.
 Oh, forgive me, the thought of taking on two gym leaders at the same time is stressing me out a little.
 I hope my current team will work well against them, but I can't know for sure.
@@ -10589,8 +10608,6 @@ In case you're wondering -- it's a building in the very north of the Battle Plaz
 你不知道在哪裡嗎？就在對戰區最北邊的建築裡。
 Right next to the entrance to the Tournament Grounds.
 就在競技大會那邊的入口處。
-The door is boarded up.
-這扇門被木板封死了。
 Hello! Would you be interested in signing a petition to demolish the road?
 你好，你願意簽署一份拆除這條路的聯名請願書嗎？
 This road currently has no financial benefit to the city ever since the bridge to the south was destroyed.
@@ -10611,34 +10628,36 @@ Eventually, we'll get enough signatures that the city's council has to listen.
 我們總有一天能得到足夠多的支持，讓議會不得不聽取我們的聲音。
 The city will be much better off for pedestrians.
 這隻會讓城市更美好。
+The door is boarded up.
+這扇門被木板封死了。
 Look at the shiny bird!
 快看那隻閃亮的鳥兒！
 I wanna go up there to talk to it, but my dads never let me.
 我想上去跟它談談，但我爸爸從來不讓我去那兒。
 When I grow up, I wanna be a shiny bird...
 等我長大了，我也要變成一隻閃亮的鳥...
+A Shiny Corviknight!
+是閃光鋼鎧鴉！
+It's too busy watching the city to notice you.
+它正忙著巡視城市，根本沒注意到你。
 There you are. Ready now?
 你在這裡。現在準備好了嗎？
 You’re insufferable some times, you know that?
 有時候你真是讓人受不了，你知道嗎？
 That last one was… real close.
 那最後一次真的很接近。
-A Shiny Corviknight!
-是閃光鋼鎧鴉！
-It's too busy watching the city to notice you.
-它正忙著巡視城市，根本沒注意到你。
-It's weird seeing the streets here so empty.
-在這裡看到街道如此空曠真是奇怪。
-It's a combination of the road closure, and the Battle Festival happening right nearby.
-這是道路封閉和戰鬥節慶典臨近的原因。
+It doesn't look like this has moved in a while.
+It doesn't look like this has moved in a while.
+Bence's House
+本斯家
 The Grand Hotel:
 宏偉酒店：
 Makya's first five-star hotel!
 馬凱亞第一家五星級！
-Bence's House
-本斯家
-It doesn't look like this has moved in a while.
-It doesn't look like this has moved in a while.
+It's weird seeing the streets here so empty.
+在這裡看到街道如此空曠真是奇怪。
+It's a combination of the road closure, and the Battle Festival happening right nearby.
+這是道路封閉和戰鬥節慶典臨近的原因。
 I'm a bit of a Striker.
 我要當前鋒！
 I got all sorts of tools that I can use to put the ball in the net.
@@ -10649,16 +10668,16 @@ You would not believe the mix-ups I do with this.
 你一定不敢相信，我竟然把這個給弄混了。
 I might be the best to ever do it, just saying.
 我可能會是史上最強的前鋒！當然我只是說說而已。
+Bogdan Cement Company
+博登澆築
+Tourism Sector
+旅行區
 Whooo-ee, look at them water towers!
 哇哦，快看這些水塔！
 Always surprises me how much is needed for concrete and other such manufacturin'.
 沒想到造它需要用那麼多混凝土！
 And I thought growin' crops needed a lot...
 比我在鄉下一年用的都多...
-Tourism Sector
-旅行區
-Bogdan Cement Company
-博登澆築
 What are you doing here?
 你在做什麼？
 Which one are you?
@@ -13823,16 +13842,12 @@ The connecting tunnel from Sweetrock was blocked by an avatar!
 How am I supposed to get my daily shipment of candies?
 我該怎麼拿到我的每日糖果配送？
 [Map195]
-A painting of a flower.
-A painting of a flower.
-The longer you look, the more Flabébé you notice!
-The longer you look, the more Flabébé you notice!
 It's a beautifully carved ice sculpture of a Grumpig.
 一座栩栩如生的噗噗豬冰雕。
-It's an overhead view of a Pokémon gym!
-It's an overhead view of a Pokémon gym!
-Did the gym look like this before Noel took over?
-Did the gym look like this before Noel took over?
+A painting of a flower.
+A painting of a flower.
+The longer you look, the more Flabébé you notice!
+The longer you look, the more Flabébé you notice!
 Yo, champ in the making!
 喲，未來的冠軍！
 Noel is an artist, painting with the colors of Ice-type and Psychic-type.
@@ -13851,10 +13866,10 @@ He'll come if you can make it all the way through the gym.
 只要打敗了道館訓練師，他就會出現的。
 Make a wave and he'll be here. Word gets around quick in these parts.
 這座城市的消息傳得很快，只要弄出點動靜，他就會為你趕來的。
-A painting of a house by a pond.
-A painting of a house by a pond.
-The reflections in the water are broken only by the ripples of falling leaves.
-The reflections in the water are broken only by the ripples of falling leaves.
+It's an overhead view of a Pokémon gym!
+It's an overhead view of a Pokémon gym!
+Did the gym look like this before Noel took over?
+Did the gym look like this before Noel took over?
 Your fighting style is truly magnificent! I feel the need to take notes.
 你的戰鬥風格真是華麗，我有必要記下這一切。
 Surely I've left my quill around somewhere...
@@ -13863,12 +13878,10 @@ You may have bested me in battle, but you'll still struggle against Noel.
 你的確戰勝了我，但仍難與諾埃爾抗衡。
 Leave me be, you nincompoop.
 離我遠點，你這個蠢貨。
-A clear glass statue of a Pidgeotto.
-A clear glass statue of a Pidgeotto.
-When put between the ice statues, the shape of the blown glass stands out!
-When put between the ice statues, the shape of the blown glass stands out!
-It's a beautifully carved ice sculpture of an Alakazam.
-一座栩栩如生的胡地冰雕。
+A painting of a house by a pond.
+A painting of a house by a pond.
+The reflections in the water are broken only by the ripples of falling leaves.
+The reflections in the water are broken only by the ripples of falling leaves.
 Hey, sorry champ, but Noel's policy here is that everybody's gotta move through the gym counter-clockwise.
 嘿，抱歉了冠軍，諾埃爾最新的規定是，每個人都必須順時針穿過道館。
 I'm assuming its got some artsy-fartsy reason.
@@ -13877,6 +13890,12 @@ So, come on over this way, yeah?
 過來這邊，好嗎？
 Yo.
 哼哼。
+It's a beautifully carved ice sculpture of an Alakazam.
+一座栩栩如生的胡地冰雕。
+A clear glass statue of a Pidgeotto.
+A clear glass statue of a Pidgeotto.
+When put between the ice statues, the shape of the blown glass stands out!
+When put between the ice statues, the shape of the blown glass stands out!
 Ugh... nothing to do but crash at home, I guess.
 唉...除了在家裡情緒崩潰，我好像什麼都做不到。
 An inspiring battle, fit for feature in my next sculpture!
@@ -13891,10 +13910,6 @@ A bust of a smiling man.
 A bust of a smiling man.
 If you tilt your head, it looks like a Zoroark!
 If you tilt your head, it looks like a Zoroark!
-It's a beautifully carved ice sculpture of the legendary Pokemon Mesprit.
-這座栩栩如生的冰雕，好像是傳說中的艾姆利多。
-The light shining through the flower petals is enchanting.
-The light shining through the flower petals is enchanting.
 Dropped and shattered...
 糟糕！不小心摔碎了...
 Wow, intense fight.
@@ -13909,24 +13924,28 @@ Cause, like...
 就好像...
 The ice...
 這冰雕...
-The face of this statue seems vaguely familiar.
-The face of this statue seems vaguely familiar.
+The light shining through the flower petals is enchanting.
+The light shining through the flower petals is enchanting.
+It's a beautifully carved ice sculpture of an Espeon.
+一座栩栩如生的太陽伊布冰雕。
 Noel is, in every sense of the word, and artist.
 諾艾爾在各種意義上都是一位藝術家。
 Wow! Top class art.
 哇！頂級的藝術水準。
 You bring your medium to a new level.
 你的創作水平成長到了新高度。
-It's a beautifully carved ice sculpture of an Espeon.
-一座栩栩如生的太陽伊布冰雕。
+The face of this statue seems vaguely familiar.
+The face of this statue seems vaguely familiar.
 It's a graphite sketch of the Gym's Greeter!
 It's a graphite sketch of the Gym's Greeter!
-An ice sculpture of a bird Pokémon.
-An ice sculpture of a bird Pokémon.
-Wait....
-Wait....
-It's glass, carefully crafted to look like ice!
-It's glass, carefully crafted to look like ice!
+Ugh, way to ruin the vibes.
+唉，真是破壞氣氛。
+That was pretty cool, I guess.
+嗯，這很酷。
+You're just here for the badge right?
+你是來拿徽章的吧？
+Heh, poser.
+呵，裝腔作勢。
 You doing good? Down for a rematch?
 你做得不錯嘛？要再來一場嗎？
 How’re you? Holding up? Good.
@@ -13995,22 +14014,20 @@ Maybe it’s common for you, but for me… my life got a whole lot easier.
 也許對你來說很平常，但它改變了我...讓我的生活輕鬆了很多。
 So chill. You deserve it.
 所以放輕鬆，這是你應得的。
-Ugh, way to ruin the vibes.
-唉，真是破壞氣氛。
-That was pretty cool, I guess.
-嗯，這很酷。
-You're just here for the badge right?
-你是來拿徽章的吧？
-Heh, poser.
-呵，裝腔作勢。
-It's an abstract landscape.
-It's an abstract landscape.
-Things seem less and less realistic the further away they are.
-Things seem less and less realistic the further away they are.
+An ice sculpture of a bird Pokémon.
+An ice sculpture of a bird Pokémon.
+Wait....
+Wait....
+It's glass, carefully crafted to look like ice!
+It's glass, carefully crafted to look like ice!
 I sparkled and shone... but you much moreso.
 我熠熠生輝...但你更加耀眼。
 A rare defeat.
 罕見的失敗。
+It's an abstract landscape.
+It's an abstract landscape.
+Things seem less and less realistic the further away they are.
+Things seem less and less realistic the further away they are.
 Not right now.
 稍等
 You bet.
@@ -15392,14 +15409,12 @@ Pride is right.
 Don't beat yourself up.
 不要自責
 [Map214]
+Some loose paper displaying the LuxTech logo.
+一些印有光華標誌的紙張。
 Leaving through -- oh. You -- you’re looking for something down here.
 離開這裡...哦！你...你是在這裡找東西？
 Come back and, uh, I’ll still be... around.
 等你回來的時候...呃...我還會在這...附近。
-Some loose paper displaying the LuxTech logo.
-一些印有光華標誌的紙張。
-The door is locked shut.
-門被鎖住了。
 I took some classes in the gym here.
 我在這個道館裡補過幾節課。
 I was a bit scared cause I heard how tough Samorn is.
@@ -15408,6 +15423,10 @@ She's the strongest gym leader in the whole region!
 她是這個地區最強的道館館主！
 But she's really nice. I had a great time.
 但她平日很是和善，懸著的心終於放下了。
+The door is locked shut.
+門被鎖住了。
+Samorn's House
+賽蒙 家
 Oh! I knew I’d find you here, my hero.
 我就知道會在這裡遇到你，我的英雄。
 You’re looking particularly ravishing today.
@@ -15488,24 +15507,6 @@ Just like you. Goodbye, \PN. I love you.
 那一切就像你一樣美好。再見，\PN，我愛你。
 Forever.
 永遠不變。
-Samorn's House
-賽蒙 家
-"Attention: All Team Chasm Grunts"
-"注意：所有裂隙隊員"
-"Team Chasm is no longer in operation, and activities here are to cease."
-"裂隙隊已正式解散，這裡的活動也將停止。"
-"Until further notice, this base is now part owned by the scholars of Novo College."
-"在另行通知之前，這個基地由望新學院暫時管理。"
-"Your admins thank you for your dedication."
-"感謝您的付出與奉獻。"
-You'd think that Samorn, the gym leader down there, would have issues getting around in her wheelchair.
-你覺得賽蒙，也就是下面那個道館的館主，坐著輪椅會不會行動不便？
-Especially in difficult terrain like this.
-尤其是在需要爬坡下坡的地形。
-At first I thought she'd use her dragons to help her down, but apparently that's too awkward.
-起初我以為她會用自己的龍屬性精靈來幫她，但那也顯得太笨了。
-Instead she just has her Runerigus do the heavy lifting. It isn't part of her team, so it gets to relax at home the rest of the day, too.
-其實她一直用一隻迭失板來做各種重活，而這隻精靈並不在她的常規出戰列表裡。
 Hello. My Druddigon and I handle trips down to Samorn's gym.
 你好，我和我的赤面龍，負責在這裡幫助需要下去的人。
 Stay away from the ledge and we won't have any problems.
@@ -15548,6 +15549,22 @@ You've bested the Dreadnaught! Well fought.
 你打敗了無畏的賽蒙，很好！
 My congratulations to you and your Pokemon.
 恭喜你和你的精靈們。
+You'd think that Samorn, the gym leader down there, would have issues getting around in her wheelchair.
+你覺得賽蒙，也就是下面那個道館的館主，坐著輪椅會不會行動不便？
+Especially in difficult terrain like this.
+尤其是在需要爬坡下坡的地形。
+At first I thought she'd use her dragons to help her down, but apparently that's too awkward.
+起初我以為她會用自己的龍屬性精靈來幫她，但那也顯得太笨了。
+Instead she just has her Runerigus do the heavy lifting. It isn't part of her team, so it gets to relax at home the rest of the day, too.
+其實她一直用一隻迭失板來做各種重活，而這隻精靈並不在她的常規出戰列表裡。
+"Attention: All Team Chasm Grunts"
+"注意：所有裂隙隊員"
+"Team Chasm is no longer in operation, and activities here are to cease."
+"裂隙隊已正式解散，這裡的活動也將停止。"
+"Until further notice, this base is now part owned by the scholars of Novo College."
+"在另行通知之前，這個基地由望新學院暫時管理。"
+"Your admins thank you for your dedication."
+"感謝您的付出與奉獻。"
 The 8th gym already. I can't believe how time flies.
 已經是第八個道館了，真不敢相信時間過得那麼快。
 I've been enjoying this. I really and truly hope that you have, too.
@@ -17205,6 +17222,10 @@ No
 Yes
 換
 [Map233]
+The shipping label says "Alola".
+The shipping label says "Alola".
+It's covered in stamps.
+It's covered in stamps.
 Once in a blue moon someone will send their Pokemon to us from overseas.
 偶爾會有人通過募捐精靈球把他們的精靈一併送給我們。
 While I appreciate the generosity, it's still quite weird.
@@ -17213,46 +17234,42 @@ It also means we have to check the Pokeball donations to make sure they're empty
 所以我們必須檢查通過募捐手段拿到的精靈球，確保它們是空的！
 We had some pretty uh...interesting scenarios before that policy.
 至於為什麼需要這樣做...呃...以前出現過一些...很有趣的情況。
-The shipping label says "Alola".
-The shipping label says "Alola".
-It's covered in stamps.
-It's covered in stamps.
 A stack of crates, all stamped with the Macro Cosmos logo.
 A stack of crates, all stamped with the Macro Cosmos logo.
+It's hastily taped shut, with the words "DON'T OPEN" on top.
+It's hastily taped shut, with the words "DON'T OPEN" on top.
+The box is shaking slightly.
+The box is shaking slightly.
 We've got too many Poké Dolls and Smoke Balls 'cause people keep donating them.
 我們再募捐活動中，收到了太多的精靈玩偶和煙霧球。
 I don't think they realize that they're useless against avatars..
 我不覺得這些東西在對付化身時能起到作用...
-It's hastily taped shut, with the words "DON'T OPEN" on top.
-It's hastily taped shut, with the words "DON'T OPEN" on top.
-The box is shaking slightly.
-The box is shaking slightly.
+A stack of crates from the Devon Corporation.
+A stack of crates from the Devon Corporation.
 Welcome to the donations center!
 歡迎來到募捐中心！
 Is there anything you'd like to donate?
 你想要獻出自己的愛心嗎？
 Every contribution helps us to meet the Avatar Crisis head on!
 每一份貢獻都會讓我們可以更輕鬆地面對化身！
-A stack of crates from the Devon Corporation.
-A stack of crates from the Devon Corporation.
 You resist the temptation to play with the fuses.
 You resist the temptation to play with the fuses.
 Crates from Silph Co.
 Crates from Silph Co.
-A palette of crates from Silph Co.
-A palette of crates from Silph Co.
 They're locked.
 They're locked.
+A palette of crates from Silph Co.
+A palette of crates from Silph Co.
 A Devon Corporation box is being repurposed to hold donated gear.
 A Devon Corporation box is being repurposed to hold donated gear.
+It's labelled "Useless". A note with the word "sell?" is underneath.
+It's labelled "Useless". A note with the word "sell?" is underneath.
 People keep coming here asking if we sell Ranger outfits.
 經常有人來這裡問我們護林員的制服賣不賣。
 Like, uh, no? We never did?
 這...呃...我們從來沒賣過啊。
 Where do people get that idea?
 他們為什麼會有這種想法的？
-It's labelled "Useless". A note with the word "sell?" is underneath.
-It's labelled "Useless". A note with the word "sell?" is underneath.
 Stacks of boxes from LuxTech.
 Stacks of boxes from LuxTech.
 [Map234]
@@ -34897,6 +34914,8 @@ Rumble
 轟隆
 Sandblasting
 噴沙
+Sand Surge
+Sand Surge
 Sand Toss
 拋熱砂
 Seismic Wave
@@ -34911,8 +34930,6 @@ Stamp Down
 衝壓
 Tail Slam
 Tail Slam
-Terraslide
-Terraslide
 Trample
 猛烈踏擊
 Tread On
@@ -37478,6 +37495,8 @@ The user causes the earth to rumble, striking every Pokémon around it and under
 使大地顫動，攻擊周圍以及地下的所有精靈。
 The user blasts the target with highly pressurized sand. Can random critical hit.
 使用者用高壓沙粒攻擊目標。可能隨機命中要害。
+The user crashes into foes on a wave of hot sand. Can't miss in sandstorm. It has a 30% chance to burn.
+The user crashes into foes on a wave of hot sand. Can't miss in sandstorm. It has a 30% chance to burn.
 The user tosses hot desert sand on the target. It has a 10% chance to burn.
 向對手投擲炎熱的沙漠沙子，10%概率使其燒傷。
 The user attacks with a tectonic vibration. It also breaks any screens protecting the target's side.
@@ -37492,8 +37511,6 @@ The user attacks by flattening the target into the ground. This resets the targe
 The user attacks by flattening the target into the ground. This resets the target's positive stat changes.
 The user slams the earth with its tail, creating a shockwave to damage the target. It has a 40% chance to lower Attack.
 The user slams the earth with its tail, creating a shockwave to damage the target. It has a 40% chance to lower Attack.
-The user charges, then attacks on the second turn. Charges instantly in sandstorm.
-The user charges, then attacks on the second turn. Charges instantly in sandstorm.
 The user tramples the target. It has a 20% chance to lower the target's Speed.
 The user tramples the target. It has a 20% chance to lower the target's Speed.
 The user attacks the opposing Pokémon by trampling it. It has a 20% chance to lower Speed.
@@ -37944,8 +37961,8 @@ The target is crushed in the user's shell, mouth, or claws, trapping and binding
 The target is crushed in the user's shell, mouth, or claws, trapping and binding it for three turns.
 The user rams the target while splashing up a lot of water. This has a 30% chance to waterlog.
 使用者在濺起大量水花的同時撞擊目標。有30%的概率使目標浸水。
-The target gets covered in sticky spines, waterlogging it and losing 1/8th of their current HP.
-The target gets covered in sticky spines, waterlogging it and losing 1/8th of their current HP.
+The target gets covered in sticky spines, waterlogging it and losing 1/8th of their max HP.
+The target gets covered in sticky spines, waterlogging it and losing 1/8th of their max HP.
 The user wields tidal power to grab at the target. This has a 10% chance to waterlog.
 使用者運用潮汐之力抓住目標。有10%的概率使目標浸水。
 The user uses a jet of water like a sword and attacks by slashing. Can random critical hit.
@@ -64713,6 +64730,30 @@ Unable to start triple battle without 3 able Pokemon.
 Unable to start triple battle without 3 able Pokemon.
 But it failed, since {1} can't have its stats modified!
 But it failed, since {1} can't have its stats modified!
+Which battle?
+Which battle?
+A battle with that name already exists.
+A battle with that name already exists.
+Are you sure? This action is permanent.
+Are you sure? This action is permanent.
+Aggression value {1} is not legal for the Avatar defined in PBS/avatars.txt section {2}.
+Aggression value {1} is not legal for the Avatar defined in PBS/avatars.txt section {2}. 
+WARNING: When trying to contruct trainer #{@id} as an extension of trainer #{parentTrainer.id}, the resultant party is larger than the maximum party size!
+WARNING: When trying to contruct trainer #{@id} as an extension of trainer #{parentTrainer.id}, the resultant party is larger than the maximum party size!
+by using {1}
+by using {1}
+by using {1} if it's male
+by using {1} if it's male
+by using {1} if it's female
+by using {1} if it's female
+when traded holding {1}
+when traded holding {1}
+at level {1} if you spend {2}
+at level {1} if you spend {2}
+an {1}
+an {1}
+a {1}
+a {1}
 [27]
 0
 Animated
