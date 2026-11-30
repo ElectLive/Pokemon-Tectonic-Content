@@ -1579,7 +1579,7 @@ I was looking around the sinkhole for the Gym Leader, but he wasn't anywhere aro
 [Map10]
 I'm training for my doctorate in Pokemon Biology.
 我在攻讀精靈生物學博士學位。
-"Do some field work!", they said. "It'll look great on your CV!', they said.
+"Do some field work!", they said. "It'll look great on your CV!", they said.
 他們都說，“去實地調研吧！這會讓你的簡歷看起來更棒！”
 Now here I am, battling the Raikou down there every day to prevent a rampage.
 所以我才來到這裡，為了防止雷皇暴走，每天都在與它進行對戰。
@@ -4550,14 +4550,7 @@ Ya shouldn't be able to do that, kiddo.
 你不該那麼做，孩子。
 Move on along now. We'll be back soon enough.
 現在繼續前進吧，我們很快就會回來的。
-The nature of Makya is so enduring! It's so charming how undeveloped everything is!
-馬凱亞的自然風光經久不衰，是如此迷人！
-What a lovely encounter with a local! Novo was so quaint, but I must go see Prizca!
-我喜歡與這裡人們的邂逅！喜歡望新鎮的古色古香，接下來一定要去宏禮市看看！
-And Maykan battling is so fierce! It must be in such a rough and tumble region.
-在馬凱亞這樣一個地形複雜的地方，連戰鬥都變得更加激烈了。
-You know, I heard that this region doesn't even have a proper GTS network! How do trainers manage?!
-你知道嗎，這個地區，連GTS那種網絡系統都沒有，他們是怎麼管理訓練師的？
+西南：荒莽火山
 Does that girl over there have a Johtoan Furret? I've never seen one myself, only the ones here in Makya.
 那邊那個女孩是不是有一隻成都地區的大尾立？我之前只見過馬凱亞的那種。
 ...
@@ -4568,22 +4561,8 @@ I wonder if Johtoan Furrets are sought after...
 不知道成都的大尾立是不是搶手貨...
 I bet Johtoan Furrets are worth quite a pretty penny here in Makya...
 我敢打賭，成都大尾立在馬凱亞肯定很值錢...
-East: Novo Town
-東：望新鎮
-North-West: Repora Forest
-西北：枯槁森林
-South-West: Barren Crater
-西南：荒莽火山
-I'm here to report on Trainer readiness for the Avatar Crisis. Care to show a demonstration?
-我是一名記者，前來報道訓練師們應對化身危機的準備情況。你能不能給我們演示一下？
-Off the record, there might be a party happening soon at the old research station in the Barren Crater. Maybe I'll see you there?
-順便說一句，荒莽火山的舊研究站很快會舉辦一場聚會，說不定我們能在那裡見面？
-I think I've some nice stuff from that. A sound bite might have been nice though...
-我在這裡收集了不少信息，如果能剪出一個片子就好了...
-Reporting on battles is a lot more interesting than my assigned task.
-報道戰鬥比我的任務有趣多了。
-Deforestation concerns due to some dirt path? The road's almost a decade old at this point...
-這條路已經有十年曆史了...更之前，這裡還是一整片森林。
+And Makyan battling is so fierce! It must be in such a rough and tumble region.
+在馬凱亞這樣一個地形複雜的地方，連戰鬥都變得更加激烈了。
 Velenz is still dealing with its avatar problem.
 夜幽市的化身問題依舊嚴重。
 I even had to leave because of all the chaos.
@@ -10396,7 +10375,7 @@ Pokemon Tectonic Development Team
 遊戲開發團隊
 Full Blast Records
 王炸唱片公司
-Pssst....
+Pssst...
 噓...
 I know I just look like a jogger, but I'm really a detective working with the Makya Rangers.
 我知道自己看起來像個慢跑者，但我真的是和馬凱亞護林員一起工作的偵探。
@@ -10502,7 +10481,7 @@ I'll be here until you wish to battle.
 我會在這裡等你的。
 No regrets!
 不要留有遺憾！
-Hmm.... should I go make a different team? Agh, I'm not sure...
+Hmm... should I go make a different team? Agh, I'm not sure...
 嗯...我需要換掉某些精靈嗎？啊...我不知道該...
 If only I had chosen different moves. Maybe I could have won that one.
 如果選的不是那個技能，或許就有機會贏了。
@@ -13898,14 +13877,16 @@ So, come on over this way, yeah?
 過來這邊，好嗎？
 Yo.
 哼哼。
-This canvas is empty.
-This canvas is empty.
-...or is it an all-white painting?
-...or is it an all-white painting?
-Ugh.... nothing to do but crash at home, I guess.
+Ugh... nothing to do but crash at home, I guess.
 唉...除了在家裡情緒崩潰，我好像什麼都做不到。
 An inspiring battle, fit for feature in my next sculpture!
 這是一次行鼓舞人心的戰鬥，我的下一個作品就會描述這個！
+This canvas is empty.
+This canvas is empty.
+...or is it an all-white painting?
+...or is it an all-white painting?
+It's a beautifully carved ice sculpture of the legendary Pokemon Mesprit.
+這座栩栩如生的冰雕，好像是傳說中的艾姆利多。
 A bust of a smiling man.
 A bust of a smiling man.
 If you tilt your head, it looks like a Zoroark!
@@ -15585,7 +15566,7 @@ I'll be here until you wish to battle.
 你準備好了再來找我吧。
 When I win, I'm gonna shout something very quotable.
 如果我贏了，我一定得喊幾句名言警句。
-Rock doggy.... no....
+Rock doggy... no...
 誒呀啊啊...不...
 Heh, now I know how the grunts felt when Yezera whipped their butts.
 呵呵，現在我好像明白葉澤拉在面對那些士兵時的感受了。
@@ -17230,7 +17211,7 @@ While I appreciate the generosity, it's still quite weird.
 雖然我很感激這種慷慨，但這仍然很奇怪。
 It also means we have to check the Pokeball donations to make sure they're empty!
 所以我們必須檢查通過募捐手段拿到的精靈球，確保它們是空的！
-We had some pretty uh....interesting scenarios before that policy.
+We had some pretty uh...interesting scenarios before that policy.
 至於為什麼需要這樣做...呃...以前出現過一些...很有趣的情況。
 The shipping label says "Alola".
 The shipping label says "Alola".
@@ -25124,7 +25105,7 @@ There's a witch. A Makyan Aromatisse. An Avatar of one.
 這裡有個女巫...一個馬凱亞芳香精的化身。
 Wanna beat it up for the government?
 你願意幫政府出力嗎？
-Uh.... if you do... come back here and I'll give you something in return.
+Uh... if you do... come back here and I'll give you something in return.
 呃...如果你願意...回來之後我會給你一些東西。
 It's in the Highland Lake. Apparently.
 它就在雲上湖，很顯眼的。
