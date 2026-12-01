@@ -22718,13 +22718,13 @@ A porta destranca com um clique.
 It's a vending machine!
 É uma máquina de vendas!
 However, it no longer holds any drinks.
-However, it no longer holds any drinks.
+Mas parece não ter mais nenhuma bebida.
 A logbook with details on Avatar experimentation.
-A logbook with details on Avatar experimentation.
+Um diário de bordo com detalhes sobre experimentos com Avatares.
 The data on Primeval and Empowered moves is particularly thorough.
-The data on Primeval and Empowered moves is particularly thorough.
+Os dados sobre movimentos Primordiais e Fortificados são bastante impressionantes.
 Using this, a unique Pokemon could probably learn to perform those moves.
-Using this, a unique Pokemon could probably learn to perform those moves.
+Usando isto, um Pokémon em particular poderia, provavelmente, aprender a usar esses movimentos.
 [Map339]
 [Map340]
 Are you ready?
