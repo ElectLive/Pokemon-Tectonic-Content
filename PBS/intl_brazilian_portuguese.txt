@@ -7750,7 +7750,7 @@ Si ocê voltá i ainda tivé uns bar nesse mundo, as bebida vão sê por minha c
 A booklet emblazoned with the Team Chasm logo.
 Um folheto estampado com a logo da Equipe Chasm.
 ...Your phone is ringing.
-...Alguém ligou para mim.
+...Alguém está ligando para você.
 It’s... your mother. It’s Mavis. Pick up?
 É... a sua mãe. É a Mavis. Atender?
 Hey, \PN? I’ve been trying to call you for hours!
@@ -22644,51 +22644,51 @@ A map would have been nice to have...
 A map would have been nice to have...
 [Map334]
 Oh?
-Oh?
+Hã?
 They’ll come with me. I couldn’t convince them to stay even if I wanted to.
-They’ll come with me. I couldn’t convince them to stay even if I wanted to.
+Virão comigo. Eu não conseguiria convencê-los a ficar, mesmo que quisesse.
 They’ll keep me safe, I know that much.
-They’ll keep me safe, I know that much.
+Eles vão me proteger, disso eu sei.
 I imagine Artemisia and the rest have given you plenty of trouble before – you know how much they love me.
-I imagine Artemisia and the rest have given you plenty of trouble before – you know how much they love me.
+Eu imagino que a Artemisia e os outros te deram muito trabalho antes — você sabe o quanto eles me amam.
 They’re the best Pokémon anyone could ask for.
-They’re the best Pokémon anyone could ask for.
+Eles são os melhores Pokémon que alguém poderia ter.
 They’re used to me disappearing. At least this time I have a good reason.
-They’re used to me disappearing. At least this time I have a good reason.
+Eles estão acostumados a eu desaparecer. Pelo menos desta vez eu tenho um bom motivo.
 My mom will worry, but she knows I can take care of myself.
-My mom will worry, but she knows I can take care of myself.
+Minha mãe vai ficar preocupada, mas ela sabe que eu consigo me virar.
 Alessa... she’ll be the first person I talk to when I get back. I miss her already.
-Alessa... she’ll be the first person I talk to when I get back. I miss her already.
+Alessa... vai ser a primeira pessoa com quem eu vou falar quando voltar. Já estou sentindo falta dela.
 But she’s used to it. She’s a better friend than I deserve.
-But she’s used to it. She’s a better friend than I deserve.
+Mas ela está acostumada. Ela é uma amiga muito melhor do que eu jamais mereci.
 No. I can’t.
-No. I can’t.
+Não. Não posso.
 Consider this my exile, or my recovery, or my finding myself. However you need to frame it.
-Consider this my exile, or my recovery, or my finding myself. However you need to frame it.
+Encare isto como meu exílio, ou minha recuperação, ou meu autodescobrimento. Encare da forma que for mais fácil para você.
 Sometimes I just... need to disappear. And I can’t think of a better place to disappear.
-Sometimes I just... need to disappear. And I can’t think of a better place to disappear.
+Às vezes, eu só... preciso desaparecer. E não consigo pensar em um lugar melhor para desaparecer.
 Like I said – I’ll return. This wasn’t our last battle.
-Like I said – I’ll return. This wasn’t our last battle.
+Como eu disse — eu vou voltar. Essa não foi a nossa última batalha.
 Oh, \PN. You’re going to make me cry again. Don’t – don’t make me cry again.
-Oh, \PN. You’re going to make me cry again. Don’t – don’t make me cry again.
+Ah, \PN. Você vai me fazer chorar de novo. Não — não me faz chorar de novo.
 ...I love you. I don’t mean that in any certain way, I just... I love you.
-...I love you. I don’t mean that in any certain way, I just... I love you.
+...Eu te amo. Não quero dizer isso em um sentido específico. Eu só... te amo.
 Thank you. Awww, \PN. I’m crying. *sniff*
-Thank you. Awww, \PN. I’m crying. *sniff*
+Obrigada. Ahhh, \PN. Eu tô chorando. *sniff*
 Are you ready to go?
-Are you ready to go?
+Vai voltar agora?
 Your Pokémon...?
-Your Pokémon...?
+E os seus Pokémon...?
 Your friends...?
-Your friends...?
+E os seus amigos...?
 Please stay.
-Please stay.
+Por favor, fique.
 Hug her.
-Hug her.
+Abraçá-la.
 Not yet.
-Not yet.
+Ainda não.
 Yeah.
-Yeah.
+Sim.
 [Map335]
 The people upstairs don't know jack.
 As pessoas no andar de cima não sabem de nada.
