@@ -6417,73 +6417,73 @@ The audience is watching in awe as a Galvantula weaves an electrified web in the
 A plateia observa, admirada, uma Galvantula tecer uma teia eletrificada com o formato de um Pikachu.
 [Map81]
 Ah, hello. A trainer, I take it?
-Ah, hello. A trainer, I take it?
+Ah, olá. Você treina Pokémon, imagino?
 And a foreigner as well. Don’t ask me how I can tell – it’s plain enough. Well, we’re alike in that.
-And a foreigner as well. Don’t ask me how I can tell – it’s plain enough. Well, we’re alike in that.
+E veio de fora do continente, também. Não me pergunte como eu soube — é bastante óbvio. Bom, somos semelhantes nesse quesito.
 Tell me, have you found any Makyan regional forms yet?
-Tell me, have you found any Makyan regional forms yet?
+Me diz: você já encontrou alguma forma regional Makiense?
 I hadn’t realized they were so poorly-known.
-I hadn’t realized they were so poorly-known.
+Não fazia ideia de que elas eram tão pouco conhecidas.
 Every region has its own unique environmental pressures. In the most extreme cases, these lead to radically different subspecies of Pokémon.
-Every region has its own unique environmental pressures. In the most extreme cases, these lead to radically different subspecies of Pokémon.
+Toda região tem suas próprias pressões ambientais particulares. Em casos mais extremos, elas levam ao surgimento de subespécies Pokémon radicalmente diferentes.
 Makya is home to its fair share.
-Makya is home to its fair share.
+Makya abriga uma boa quantidade delas.
 How unfortunate. I hear Makyan Sentrets have been a favorite of trainers seeking to challenge Eko.
-How unfortunate. I hear Makyan Sentrets have been a favorite of trainers seeking to challenge Eko.
+Que pena. Ouvi dizer que Sentrets Makienses têm sido os favoritos para treinadores querendo desafiar y Eko.
 Perhaps you could benefit from one?
-Perhaps you could benefit from one?
+Quem sabe você não possa se beneficiar de um?
 Good. I can imagine they’d be invaluable to a trainer.
-Good. I can imagine they’d be invaluable to a trainer.
+Ótimo. Posso imaginar que elas são inestimáveis para quem treina Pokémon.
 More options is rarely a downside, now is it?
-More options is rarely a downside, now is it?
+Ter mais opções raramente é um ponto negativo, não é mesmo?
 Indeed? Perhaps when I am less busy I’ll collect data from trainers who have witnessed these creatures in battle personally.
-Indeed? Perhaps when I am less busy I’ll collect data from trainers who have witnessed these creatures in battle personally.
+É mesmo? Talvez, quando estiver menos ocupado, juntarei dados de treinadores que testemunharam essas criaturas em batalha pessoalmente.
 But manners elude me, apparently.
-But manners elude me, apparently.
+Ah, aparentemente, perdi minhas maneiras.
 I am <imp>Keoni</imp>, from Alola.
-I am <imp>Keoni</imp>, from Alola.
+Meu nome é <imp>Keoni</imp>, sou de Alola.
 I study form changes in Pokémon, with a focus on regional forms.
-I study form changes in Pokémon, with a focus on regional forms.
+Estudo mudanças de forma em Pokémon, com especialidade em formas regionais.
 I’m not exactly a Professor, but I like to think I’ve provided the world with some works of value.
-I’m not exactly a Professor, but I like to think I’ve provided the world with some works of value.
+Não sou exatamente um Professor, mas gosto de pensar que tenho alguns trabalhos de valor pro mundo.
 Would you assist me in gathering some data? You’re a trainer, after all.
-Would you assist me in gathering some data? You’re a trainer, after all.
+Você poderia me ajudar a coletar mais dados? Você treina Pokémon, afinal.
 I recently caught this peculiar Sentret. Perhaps we could battle?
-I recently caught this peculiar Sentret. Perhaps we could battle?
+Recentemente, capturei este Sentret peculiar. O que acha de uma batalha?
 Well, I wouldn’t want to impose on you. I’m sure you’re very busy.
-Well, I wouldn’t want to impose on you. I’m sure you’re very busy.
+Bom, não pretendo te obrigar. Tenho certeza que tem muito a fazer.
 Very good. I’ll be taking notes, if you don’t mind.
-Very good. I’ll be taking notes, if you don’t mind.
+Ótimo. Estarei fazendo algumas anotações, se não se importar.
 Would you agree to a quick battle, then?
-Would you agree to a quick battle, then?
+Você concorda em fazermos uma rápida batalha, então?
 Well fought.
-Well fought.
+Bela batalha.
 It certainly is a peculiar creature, isn’t it? That eye-like structure isn’t a sensory organ – at least not in the traditional sense.
-It certainly is a peculiar creature, isn’t it? That eye-like structure isn’t a sensory organ – at least not in the traditional sense.
+É, sem dúvida, uma criatura bem peculiar, não é? Aquela estrutura similar a um olho não é um órgão sensorial — pelo menos, não no sentido tradicional.
 It projects psychic force and enables some kind of limited telepathy.
-It projects psychic force and enables some kind of limited telepathy.
+Ela projeta força psíquica e permite algum tipo de telepatia limitada.
 What pressures could cause such an adaptation…? Perhaps some manner of Fighting-type predator?
-What pressures could cause such an adaptation…?  Perhaps some manner of Fighting-type predator?
+Que tipo de pressão poderia ter causado tal adaptação…? Talvez algum tipo de predador do tipo Lutador?
 Ah, but forgive me for wasting your time.
-Ah, but forgive me for wasting your time.
+Ah, mas peço desculpas por desperdiçar seu tempo.
 Here, take these. Perhaps you’ll do some field research of your own, eh?
-Here, take these. Perhaps you’ll do some field research of your own, eh?
+Aqui, pegue isto. Quem sabe você não faz algumas pesquisas de campo por conta própria, hein?
 I’ve heard of a pair of Makyan Pokémon on the <imp>banks of the Eleig River</imp>.
-I’ve heard of a pair of Makyan Pokémon on the <imp>banks of the Eleig River</imp>.
+Ouvi falar de um par de Pokémon Makienses nas <imp>margens do rio Eleig</imp>.
 Perhaps I’ll find some answers there…
-Perhaps I’ll find some answers there…
+Talvez eu encontre algumas respostas por lá…
 Makyan forms?
-Makyan forms?
+Forma Makiense?
 Not yet.
-Not yet.
+Ainda não.
 I have.
-I have.
+Encontrei.
 And fought with them.
-And fought with them.
+Já até usei em batalha.
 Not right now.
-Not right now.
+Agora não.
 Sure.
-Sure.
+Pode ser.
 [Map82]
 A locked door. It has a slot for a keycard.
 Uma porta trancada. Possui uma abertura para a inserção de um cartão de acesso.
