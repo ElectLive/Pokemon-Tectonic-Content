@@ -2956,7 +2956,6 @@ Pokemon = NIBELONG,70
     Moves = SACREDLOTS,ASSIST,FAKEOUT
     AbilityIndex = 0 # Long Odds
 Pokemon = UNOWN,70
-    Form = 28 # A Form
     Moves = SECRETPOWER,DISCOVEREDPOWER
     AbilityIndex = 0 # Accumulation
 #-------------------------------
