@@ -761,7 +761,7 @@ Escuta, jovem, eu vou te dar mais um aviso: ou você vira sorvete e evapora daqu
 Hah, well, you win some, you lose some. I'm not so broken up about it.
 Hah, bom, dia da caça, dia do caçador. Num vô me remoer por causa disso.
 Helena can't afford proper guards for LuxTech's shipments, so there'll always be business for me. See you around, hero.
-A Helena não tem condição de pagar por guardas que se prezem para as entregas da LuxTech, então sempre vai ter trabalho pra mim. Te vejo por aí, heróizinho.
+A Helena não tem condição de pagar por guardas que se prezem para as entregas da LuxTech, então sempre vai ter trabalho pra mim. Te vejo por aí, protagonista de segunda.
 C'mon, kid. We're not giving up on this little nook unless we have to... and I'm not scared of your little posse.
 Qual foi, pivete. A gente não vai abrir mão desse cantinho, a não ser que sejamos obrigados... e eu não tenho medo da sua trupe.
 No thanks.
@@ -5174,7 +5174,7 @@ Tá afim di mi ajudá a treiná?
 You ain’t just any two-bit tourist, are you?
 Tu num é só um turista quarqué, né?
 Tell me: you got a rival? Someone that you keep running into at the worst times? Pushes you to your limit?
-Diz pra mim: tu tem rivar? Arguém qui tu sempre acaba trombano nos pior momento? Arguém qui ti leva ao teu limite?
+Diz pra mim: tu tem rivár? Arguém qui tu sempre acaba trombano nos pior momento? Arguém qui ti leva ao teu limite?
 Oh, I’ve heard that one before. Family drama. Tale as old as time.
 Ah, já orvi essa história antes. Drama di famía. Crássico.
 Best of luck with that, I s’pose.
@@ -5188,7 +5188,7 @@ Desde qui tu tenha arguém – ocê pricisa di arguém.
 Really? Nobody good enough for ya?
 Sério? Ninguém é bão o bastante pra tu?
 Well, s’pose it don’t matter too much. You’ve done plenty fine without one so far, right?
-Bem, acho qui num importa tanto ansim. Tu ta ino bem dimais da conta sem um rivar até agora, num tá?
+Bem, acho qui num importa tanto ansim. Tu ta ino bem dimais da conta sem um rivár até agora, num tá?
 Hah!
 Hah!
 Nah, kid. I already crossed that bridge, and it’s the kinda road ya don’t walk twice.
@@ -6074,7 +6074,7 @@ Honestamente, só pegue para você. Facilite o meu trabalho.
 They don't pay me enough to deal with this stuff.
 Não me pagam o suficiente para lidar com essas coisas.
 A book detailing how TMs are made. Porygon makes the process faster than ever!
-Um livro detalhando como MTs são feitos. Porygon tornam o processo mais rápido do que nunca!
+Um livro detalhando como MTs são feitas. Porygon tornam o processo mais rápido do que nunca!
 Helena, the gym leader, is one of the executives here.
 Helena, a líder de ginásio, é uma das executivas aqui.
 She's in charge of the logistics and funding for LuxTech's projects.
@@ -8258,159 +8258,159 @@ Release Jirachi forever.
 Soltá-lo para sempre.
 [Map122]
 North: Sewer Junction
-North: Sewer Junction
+Norte: Junção De Esgotos
 North-East: Exit to Eleig Stretch Sewer Maintenance
-North-East: Exit to Eleig Stretch Sewer Maintenance
+Nordeste: Saída para a Manutenção De Esgoto Do Trecho Do Rio Eleig
 South: Exit to LuxTech Rec Center
-South: Exit to LuxTech Rec Center
+Sul: Saída para o Centro Recreativo Da LuxTech
 South: Exit to LuxTech Campus
-South: Exit to LuxTech Campus
+Sul: Saída para o Campus Da LuxTech
 How d’ya do? Can’t beat the stench out here.
-How d’ya do? Can’t beat the stench out here.
+Como ocê tá? Aqui em baixo, num tem muito como iscapá desse fedô.
 Sinuses ain’t stung this bad since that shot of Reuniclus liquid came back up.
-Sinuses ain’t stung this bad since that shot of Reuniclus liquid came back up.
+Num mi sintia tão mar ansim desdi qui eu tentei virá um copo di líquido di Reuniclus.
 Ah, I don’t get paid to complain, though. This Trubbish is bein’ real stubborn.
-Ah, I don’t get paid to complain, though. This Trubbish is bein’ real stubborn.
+Ah, mas eu num sô paga pra reclamá. Esse Trubish aqui num arreda o pé.
 Mind lendin’ a hand? The way folks like us do?
-Mind lendin’ a hand? The way folks like us do?
+Ocê pode mi dá uma mãozinha? Do jeitinho qui gente como nóis fais?
 I’m a trainer. Real trainer, too – I train, y’see.
-I’m a trainer. Real trainer, too – I train, y’see.
+Eu sô uma treinadora. Uma treinadora di verdade, incrusive — eu treino, sabe?
 Train people’s Pokémon for money. We had a scuffle back in Novo Town… which ya won.
-Train people’s Pokémon for money. We had a scuffle back in Novo Town… which ya won.
+Treino os Pokémon das pessoa por dinhêro. Nóis tivemo uma batáia lá na Cidade Nova… i ocê venceu.
 If ya wanna know more than that, shame. We got a business relationship, yeah?
-If ya wanna know more than that, shame. We got a business relationship, yeah?
+Si ocê quisé sabê mais du qui isso, qui pena. Nossa relação é só profissionar, intendeu?
 Now give me that rematch.
-Now give me that rematch.
+Agora mim dê uma revanche.
 Tch. Cold.
-Tch. Cold.
+Tsc. Rude.
 Welp, I’ll just park my ass here till this sack o’ trash works up the nerve to get its feet wet.
-Welp, I’ll just park my ass here till this sack o’ trash works up the nerve to get its feet wet.
+Bão, eu vô ficá encaiada aqui até qui esse saco di lixo tome corage pra moiá os pé.
 Get that toxin pumpin’, ya know?
-Get that toxin pumpin’, ya know?
+Fazê a toxina circulá, sabe?
 You’re one of them reliable sorts, ain’tcha? Disgusting.
-You’re one of them reliable sorts, ain’tcha?  Disgusting.
+Ocê é do tipo confiável, num é? Qui nojo.
 Ah, I kid, I kid! Nice to see a little innocence ‘round these parts.
-Ah, I kid, I kid! Nice to see a little innocence ‘round these parts.
+Ahh, é brincadera, é brincadera! É bão vê um cadin di inocência nessas banda.
 Now c’mon, show me your vicious side.
-Now c’mon, show me your vicious side.
+Agora vamo lá, mi mostra o seu lado mar.
 Got a bin liner to train and nobody to keep me company.
-Got a bin liner to train and nobody to keep me company.
+Eu tô com um saco di lixo pra treiná i ninguém pra mi fazê companhia.
 Mind lendin’ a hand?
-Mind lendin’ a hand?
+Ocê pode mi dá uma mãozinha?
 Ah, I kid, I kid! Nice to see a little innocence 'round these parts.
-Ah, I kid, I kid! Nice to see a little innocence 'round these parts.
+Ahh, é brincadera, é brincadera! É bão vê um cadin di inocência nessas banda.
 Ya see that? I knew you had a mean side.
-Ya see that? I knew you had a mean side.
+Tá veno só? Eu sabia qui ocê tinha um lado marvado.
 Downright sadistic. Always good to have a bit o’ your inner psychopath available.
-Downright sadistic. Always good to have a bit o’ your inner psychopath available.
+Compretamente brutar. É sempre bão tê um tequin do seu psicopata interior disponíver.
 Real ace up your sleeve kinda deal, y’see what I’m sayin’?
-Real ace up your sleeve kinda deal, y’see what I’m sayin’?
+É uma boa carta pra si tê na manga, sabe?
 Babyface like you got plenty of room to blindside somebody.
-Babyface like you got plenty of room to blindside somebody.
+Um rostin di bebê como o teu pode facirmente abaixá a guarda das pessoa.
 Love to see it happen, love to see ya take it to heart.
-Love to see it happen, love to see ya take it to heart.
+Eu adoraria vê isso acontecê, adoraria vê ocê levá esse conselho a sério.
 You’re a hero. Look at yourself.
-You’re a hero. Look at yourself.
+Ocê tem tanto potenciar. Óia só procê.
 But don’t get pinned down by the role – have some fun with it.
-But don’t get pinned down by the role – have some fun with it.
+Mas num fica si limitano por causa desse papér — si diverte um cadin também.
 Play the rival a bit, yeah? Be a heel.
-Play the rival a bit, yeah? Be a heel.
+Faz o papér di rivár às vêis, né? Seja um pouco insuportáver, também.
 Ah, nevermind me. Maybe you’re better at playing the hero, through and through.
-Ah, nevermind me. Maybe you’re better at playing the hero, through and through.
+Ah, num liga pra eu. Tarvêis ocê seja mió no papér di protagonista, no fim das conta.
 Me? I’m a rival. I ain’t your rival, but I was a rival.
-Me? I’m a rival. I ain’t your rival, but I was a rival.
+Já eu? Eu sô uma rivár. Não sô a <i>sua</i> rivár, mas já fui <i>uma</i> rivár.
 I wasn’t ever meant for big things, ya know? But I help keep heroes on their toes.
-I wasn’t ever meant for big things, ya know? But I help keep heroes on their toes.
+Eu num fui feita pra conquistá grandes coisa, sabe? Mas eu ajudo os herói a ficá na mió forma.
 And, hell, maybe I have some fun along the way. Make some friends, yeah?
-And, hell, maybe I have some fun along the way.  Make some friends, yeah?
+Ah, poxa, tarvêis eu também mi divirta fazeno isso. Fazê umas amizade, né?
 Those days are behind me, but ya can’t teach me new tricks.
-Those days are behind me, but ya can’t teach me new tricks.
+Aqueles tempo já si foram, mas num dá pra mi insiná truque novo.
 Fightin’ you feels like old times. I 'preciate it.
-Fightin’ you feels like old times. I 'preciate it.
+Bataiá c'ocê mi fais lembrá dos véio tempo. Muito obrigada.
 The name’s <imp>Alessa</imp>, by the by.
-The name’s <imp>Alessa</imp>, by the by.
+Meu nome é <imp>Alessa</imp>, a propósito.
 'Fraid I can’t chat any longer, though. I’m off to the big city.
-'Fraid I can’t chat any longer, though. I’m off to the big city.
+Infilizmente, eu num posso conversá por mais tempo. Tenho qui í pra cidade grande. 
 Some bigshot CEO’s kid needs his reserves trained up ASAP.
-Some bigshot CEO’s kid needs his reserves trained up ASAP.
+Um pivete filho di uma CEO importante pricisa qui eu treine uns Pokémon pra ele o quanto antes.
 Speakin' of trainin', ya should have one of these.
-Speakin' of trainin', ya should have one of these.
+Falando di treiná, ocê já divia tê um desses.
 I'm sure it'll come in handy, if ya keep roughin' it in sewers and the like.
-I'm sure it'll come in handy, if ya keep roughin' it in sewers and the like.
+Eu tenho certeza qui isso vai sê útil, si ocê continuá perambulando em uns lugar pirigoso como este aqui.
 Anywho, see ya 'round. Don’tcha keep me waitin’.
-Anywho, see ya 'round. Don’tcha keep me waitin’.
+Di quarqué forma, ti vejo por aí. Num mi deixa isperano.
 It is always important to give back from where you have taken!
-It is always important to give back from where you have taken!
+É sempre importante retribuir aos lugares de onde você retirou!
 My friend and I have been feeding the Munchlax down here as thanks for providing us with important battle items.
-My friend and I have been feeding the Munchlax down here as thanks for providing us with important battle items.
+Minha amiga e eu temos alimentado os Munchlax daqui debaixo como um agradecimento por nos proverem com itens de batalha importantes.
 We've done our part, but perhaps you would like to join us? The Pokemon down here love Big Malasadas.
-We've done our part, but perhaps you would like to join us? The Pokemon down here love Big Malasadas.
+Fizemos nossa parte, mas talvez queiras unir-se a nós? Os Pokémon daqui amam Sonhos Grandes.
 If you could get a batch of ten from the LuxTech food vendor, we could do a little bit of good.
-If you could get a batch of ten from the LuxTech food vendor, we could do a little bit of good.
+Se você conseguir uma fornada de dez deles do vendedor de comidas na LuxTech, poderíamos fazer um pouco de bondade.
 That is alright Trainer, my friend and I have more than enough.
-That is alright Trainer, my friend and I have more than enough.
+Não tem problema, viajante. Minha amiga e eu temos mais do que o suficiente.
 But consider my offer! It is not about wealth, it is about reciprocity.
-But consider my offer! It is not about wealth, it is about reciprocity.
+Mas considere a minha oferta! Não é sobre riqueza, é sobre reciprocidade.
 Fantastic! The Pokemon here will appreciate your kindness!
-Fantastic! The Pokemon here will appreciate your kindness!
+Fantástico! Os Pokémon daqui amarão a sua bondade!
 I don't see enough for a batch, Trainer. Perhaps you are mistaken.
-I don't see enough for a batch, Trainer. Perhaps you are mistaken.
+Não vejo sonhos suficientes para uma fornada, Viajante. Talvez tenha se enganado?
 Big Malasadas are sold at the LuxTech Campus. You should be able to purchase a batch there.
-Big Malasadas are sold at the LuxTech Campus. You should be able to purchase a batch there.
+Sonhos Grandes são vendidas no Campus Da LuxTech. Você pode comprar uma fornada por lá.
 It would be foolish of me to talk about reciprocity and not reciprocate!
-It would be foolish of me to talk about reciprocity and not reciprocate!
+Seria tolo de minha parte falar de retribuição, mas não retribuir!
 Here, Trainer. It is not much, but it is a gift.
-Here, Trainer. It is not much, but it is a gift.
+Aqui, Viajante. Sei que não é muito, mas é um presente.
 Enjoy the world, Trainer. It is there for us, and we are there for it.
-Enjoy the world, Trainer. It is there for us, and we are there for it.
+Aproveite o mundo, Viajante. Ele está aqui por nós, e estamos aqui por ele.
 These Pokemon are happy as a direct result of your actions.
-These Pokemon are happy as a direct result of your actions.
+Estes Pokémon serão felizes por resultado direto de suas ações.
 Not every Pokemon will have a grand adventure with a Trainer.
-Not every Pokemon will have a grand adventure with a Trainer.
+Nem todo Pokémon terá uma grande aventura com um Treinador.
 It is important to remember that those Pokemon matter just the same.
-It is important to remember that those Pokemon matter just the same.
+É importante lembrar que tais Pokémon são igualmente importantes.
 You know, I feel a little bad about stealing all those Nuggets from the Pokemon down here...
-You know, I feel a little bad about stealing all those Nuggets from the Pokemon down here...
+Sabe, me sinto um pouco mal por ter roubado tantas Pepitas dos Pokémon aqui embaixo.
 It reeks down here, but the Pokemon in this place are pretty friendly.
-It reeks down here, but the Pokemon in this place are pretty friendly.
+Aqui em baixo fede, mas os Pokémon deste lugar são bem amigáveis.
 They're more used to human contact than most, given how these are sewers and all.
-They're more used to human contact than most, given how these are sewers and all.
+Eles estão mais acostumados ao contato humano do que muitos outros, tendo em vista que isto aqui é um esgoto e tudo mais.
 You're a LuxTech employee, aren't you?!
-You're a LuxTech employee, aren't you?!
+Você trabalha pra LuxTech, não trabalha?!
 I'm gonna steal your TMs!
-I'm gonna steal your TMs!
+Vou roubar as suas MTs!
 Silver Ninjask isn't going to be happy...
-Silver Ninjask isn't going to be happy...
+O Ninjask Prateado não vai gostar nada disso...
 Now this job's gone completely sideways. Thanks a lot.
-Now this job's gone completely sideways. Thanks a lot.
+Agora esse trampo foi completamente pro beleléu. Valeu mesmo.
 You better watch your back when you walk away or I might snatch those TMs from you after all.
-You better watch your back when you walk away or I might snatch those TMs from you after all.
+É melhor você prestar atenção quando estiver saindo daqui, ou eu vou acabar larapiando essas MTs.
 I don't think I'm at the right river...
-I don't think I'm at the right river...
+Acho que eu não tô no rio certo...
 I guess I'm gonna go for a swim... Please close your eyes...
-I guess I'm gonna go for a swim... Please close your eyes...
+Acho que eu vou nadar... Por favor, feche os olhos...
 This place doesn't look fun to swim through...
-This place doesn't look fun to swim through...
+Mas esse lugar não parece divertido para nadar...
 Can I borrow your surfboard?
-Can I borrow your surfboard?
+Você pode me emprestar a sua prancha de surfe?
 No? Ok...
-No? Ok...
+Não? Tá...
 Who are you?
-Who are you?
+Quem é você?
 Nah.
-Nah.
+Nem.
 Sure.
-Sure.
+Claro.
 I get it.
-I get it.
+É. Eu entendo.
 Kinda?
-Kinda?
+Mais ou menos...?
 What?
-What?
+Quê?
 I don't have any right now.
-I don't have any right now.
+Não tenho nenhum no momento.
 Yeah, I've got a batch.
-Yeah, I've got a batch.
+Sim, tenho uma fornada.
 [Map123]
 Only authorized personnel are allowed through this door.
 Apenas pessoal autorizado é permitido além desta porta.
@@ -9778,9 +9778,9 @@ Ei!
 I'm bored and want to have fun. Let's play hide and seek!
 Eu tô morrendo de tédio e quero brincar. Vamos jogar esconde-esconde!
 I took some TMs from my Pa when he wasn't looking.
-Eu peguei alguns MTs do meu Papai quando ele não tava olhando.
+Eu peguei algumas MTs do meu Papai quando ele não tava olhando.
 If you can find me, I'll give the TMs to you.
-Se conseguir me achar, eu dou os MTs pra você!
+Se conseguir me achar, eu dou as MTs pra você!
 I'll be somewhere on the route to the foreclosed tunnel. Smell ya later!
 Eu vou estar em algum lugar no caminho pro Túnel Interditado. Inté, jacaré!
 Closed while Lambert participates in the Makya Championship Tournament.
@@ -53023,7 +53023,7 @@ Pokémon Lure
 Hide and Seek
 Esconde-Esconde
 TM Kid
-Criança Dos MTs
+Criança Das MTs
 Find him.
 Encontre-o.
 Find him again.
