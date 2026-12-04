@@ -8380,7 +8380,7 @@ Você trabalha pra LuxTech, não trabalha?!
 I'm gonna steal your TMs!
 Vou roubar as suas MTs!
 Silver Ninjask isn't going to be happy...
-O Ninjask Prateado não vai gostar nada disso...
+A Ninjask Prateada não vai gostar nada disso...
 Now this job's gone completely sideways. Thanks a lot.
 Agora esse trampo foi completamente pro beleléu. Valeu mesmo.
 You better watch your back when you walk away or I might snatch those TMs from you after all.
@@ -25984,159 +25984,159 @@ You've found Jbsundown, an assistant coder!
 [Map425]
 [Map426]
 You want power enlargement pills?
-You want power enlargement pills?
+Você quer umas pílulas para aumentar o tamanho do seu poder?
 There has to be a better way to run this business...
-There has to be a better way to run this business...
+Preciso de um método melhor para vender as minhas pílulas...
 Not interested in my pills?
-Not interested in my pills?
+Não tem interesse nas pílulas?
 Business has been rough lately.
-Business has been rough lately.
+As vendas têm sido difíceis ultimamente.
 Maybe it's the clown outfit...
-Maybe it's the clown outfit...
+Talvez seja por causa da roupa de palhaço...
 Getting these berries into Makya is no joke.
-Getting these berries into Makya is no joke.
+Trazer essas frutas para Makya não é brincadeira.
 Thankfully I've got my cute charms and a stolen idol outfit!
-Thankfully I've got my cute charms and a stolen idol outfit!
+Por sorte, tenho meu charme fofo e uma roupa de <i>idol</i> roubada!
 Silver Ninjask. Hacker.
-Silver Ninjask. Hacker.
+Ninjask Prateada. Hacker.
 LuxTech still thinks I'm a myth, but I'm real alright.
-LuxTech still thinks I'm a myth, but I'm real alright.
+LuxTech ainda acha que não passo de um mito, mas sou bem real.
 Real enough to sell you these TMs, none of which have been brought to market.
-Real enough to sell you these TMs, none of which have been brought to market.
+Real o suficiente para te vender estas MTs, nenhuma das quais pode ser encontrada no mercado.
 It might not look like it, but the sewers here are ancient.
-It might not look like it, but the sewers here are ancient.
+Pode até não parecer, mas este esgoto é muito antigo.
 It's been modernized sure, but this place is still thousands of years old.
-It's been modernized sure, but this place is still thousands of years old.
+Ele com certeza foi modernizado, mas este lugar tem milhares de anos de idade.
 This space here is exhilarating.
-This space here is exhilarating.
+Este lugar é emocionante.
 It also smells really bad.
-It also smells really bad.
+Mas também cheira muito mal.
 This dynamite was meant to clear rubble in Velenz.
-This dynamite was meant to clear rubble in Velenz.
+Esta dinamite foi feita para ser usada para limpar escombros em Velenze.
 With all the chaos, I knew they wouldn't notice if a couple sticks went missing.
-With all the chaos, I knew they wouldn't notice if a couple sticks went missing.
+Com todo aquele caos, eu sabia que não perceberiam se algumas bananas desaparecessem.
 $12k for 3 sticks, that's my first and only offer.
-$12k for 3 sticks, that's my first and only offer.
+$12.000 por 3 bananas, essa é minha primeira e única oferta.
 Jeeze, it's like people don't respect graft anymore.
-Jeeze, it's like people don't respect graft anymore.
+Nossa, parece que as pessoas não respeitam mais a corrupção.
 My side-gig really is boomin'!
-My side-gig really is boomin'!
+Minha renda extra tá bombando!
 You hand over $12,000 in exchange.
-You hand over $12,000 in exchange.
+Você paga $12.000 em troca.
 Alright, gotta return to my shift watchin' that stupid ghost town.
-Alright, gotta return to my shift watchin' that stupid ghost town.
+Beleza, tenho que voltar pro meu expediente vigiando aquela cidade fantasma estúpida.
 Not like anything's gonna happen.
-Not like anything's gonna happen.
+Como se alguma coisa fosse acontecer por lá.
 I don't see the cash on ya. No tricks, now!
-I don't see the cash on ya. No tricks, now!
+Não tô vendo o dinheiro. Sem truques por aqui!
 North-West: Exit to Aegis Insurance
-North-West: Exit to Aegis Insurance
+Noroeste: Saída para a Seguradora Aegis
 North-East: Exit to Full Blast Records
-North-East: Exit to Full Blast Records
+Nordeste: Saída para a Gravadora Full Blast
 East: Battle Plaza Underground
-East: Battle Plaza Underground
+Leste: Subterrâneo Da Praça De Batalha
 South-East: Exit to Eleig River Crossing
-South-East: Exit to Eleig River Crossing
+Sudeste: Saída para a Travessia Do Rio Eleig
 You're looking at the person who performed the world's first chemical synthesis of Gleam Powder!
-You're looking at the person who performed the world's first chemical synthesis of Gleam Powder!
+Você está olhando para a primeira pessoa do mundo a fazer uma síntese química de Pó Cintilante!
 In order to fund further research, I want to find a buyer for this extremely rare substance.
-In order to fund further research, I want to find a buyer for this extremely rare substance.
+Para poder financiar uma pesquisa mais aprofundada, preciso encontrar alguém para comprar esta raríssima substância.
 You seem like the kind of person that'd like shiny Pokemon.
-You seem like the kind of person that'd like shiny Pokemon.
+Você parece o tipo de pessoa que gosta de Pokémon shiny.
 Interested in purchasing this vial of Gleam Powder? Estimated costs total at $250,000.
-Interested in purchasing this vial of Gleam Powder?  Estimated costs total at $250,000.
+Tem interesse em comprar este frasco de Pó Cintilante? O valor estimado é de $250.000.
 I've had sponsors with that kind of money.
-I've had sponsors with that kind of money.
+Já tive patrocinadores com esse dinheiro.
 I'm not surprised that you don't.
-I'm not surprised that you don't.
+Não me surpreende que você não tenha.
 Research pays, if you take the necessary risks.
-Research pays, if you take the necessary risks.
+Pesquisas dão retorno, se você quiser correr os riscos necessários.
 Science, and the profits therein, call me away.
-Science, and the profits therein, call me away.
+A ciência — e os lucros que ela proporciona — estão me chamando.
 Good bye.
-Good bye.
+Até mais.
 I estimated the probability that you were lying at 93%.
-I estimated the probability that you were lying at 93%.
+Estimei a probabilidade de você estar mentindo em 93%.
 It appears that you don't have the funds.
-It appears that you don't have the funds.
+Parece que você não possui os recursos necessários.
 No funny business, no refunds.
-No funny business, no refunds.
+Nada de joguinhos, nada de reembolsos.
 You got a problem, take it up with the boss. He probably ain't gonna listen though, heh.
-You got a problem, take it up with the boss. He probably ain't gonna listen though, heh.
+Se tiver um problema, fale com o chefe. Ele provavelmente não vai querer te escutar, heh.
 The stuff I picked up here is gonna give me a crazy edge in battle.
-The stuff I picked up here is gonna give me a crazy edge in battle.
+As coisas que eu comprei aqui vão me dar uma vantagem absurda em batalha.
 Gems are freakin' crazy, your mons will do some serious damage with 'em.
-Gems are freakin' crazy, your mons will do some serious damage with 'em.
+As Jóias são uma doideira. Os seus Pokémon podem causar um dano absurdo com elas.
 Sorry if the prices are high for these TMs, the mons down here have been gettin' real bitey.
-Sorry if the prices are high for these TMs, the mons down here have been gettin' real bitey.
+Desculpe se os preços destas MTs são muito altos: os Pokémon aqui embaixo têm sido bem agressivos ultimamente.
 Ever since that Cobalion showed up, they're like LuxTech narcs...
-Ever since that Cobalion showed up, they're like LuxTech narcs...
+Desde que aquele Cobalion deu as caras, eles estão agindo como se fossem informantes da LuxTech...
 I swear they've got patrols running and everything. Can't take my normal routes anymore.
-I swear they've got patrols running and everything.  Can't take my normal routes anymore.
+Eu juro que eles até formaram patrulhas e tudo mais. Não posso mais fazer os percursos que fazia antes.
 Hey, bub, back off.
-Hey, bub, back off.
+Ei, figura, um passo para trás.
 Don't be like that little girl I had to shove into the sewage the other day.
-Don't be like that little girl I had to shove into the sewage the other day.
+Não seja como aquela garotinha que eu tive que empurrar pro esgoto no outro dia.
 A "heart for justice" doesn't make you invincible, it turns out.
-A "heart for justice" doesn't make you invincible, it turns out.
+Ter "um coração que anseia a justiça" não te torna invencível, ao que parece.
 Hey! You there! Where's your ID?
-Hey! You there! Where's your ID?
+Ei! Você aí! Me mostra a sua identificação!
 Haha, just bustin' your chops. You don't need an ID to be down here.
-Haha, just bustin' your chops. You don't need an ID to be down here.
+Haha, tô só brincando. Você não precisa de nenhuma identificação para estar aqui embaixo.
 In fact, I stole this whole outfit. I don't even work here!
-In fact, I stole this whole outfit. I don't even work here!
+Na verdade, este uniforme aqui é roubado. Eu nem sequer trabalho aqui!
 Alright, you can pass through. But I got my eyes on you.
-Alright, you can pass through. But I got my eyes on you.
+Beleza, você pode passar. Mas eu tô de olho em você.
 Make sure you report your activity to HR.
-Make sure you report your activity to HR.
+Não esqueça de reportar suas atividades aqui pro RH.
 Prizca Black Market
-Prizca Black Market
+Mercado Negro De Prizca
 A photoshoot in the sewers, so avant-garde!
-A photoshoot in the sewers, so avant-garde!
+Um ensaio fotográfico nos esgotos. Isso é tão <i>avant-garde</i>!
 Strange photoshoots will get me fame. The smell on the other hand...
-Strange photoshoots will get me fame. The smell on the other hand...
+Ensaios fotográficos bizarros vão me levar à fama. O cheiro, por outro lado...
 How did I get even get here?
-How did I get even get here?
+Como eu sequer vim parar aqui embaixo?
 If you see my camera man, tell him where I am.
-If you see my camera man, tell him where I am.
+Se você vir meu fotógrafo, diga a ele onde estou.
 I got a tip off about a first edition "The Adventures of Mighty Morpeko" being sold here in the Black Market.
-I got a tip off about a first edition "The Adventures of Mighty Morpeko" being sold here in the Black Market.
+Ouvi falar que uma primeira edição de "As Aventuras Do Poderoso Morpeko" está sendo vendida aqui no Mercado Negro.
 When it turns out to be a forgery, I'm so going to expose them to my internet friends.
-When it turns out to be a forgery, I'm so going to expose them to my internet friends.
+Quando eu descobrir que é tudo uma fraude, vou expor eles tanto pros meus amigos da internet. 
 ROFL.
 ROFL.
 The insurance business is all about predicting the future.
-The insurance business is all about predicting the future.
+O segredo do setor de seguros é saber prever o futuro.
 Too bad I'm completely unpredictable!
-Too bad I'm completely unpredictable!
+É uma pena que eu seja completamente imprevisível!
 Well, I definitely didn't predict that.
-Well, I definitely didn't predict that.
+Bem, eu definitivamente não previ isso.
 Excuse me, I've got to update my mathematical models...
-Excuse me, I've got to update my mathematical models...
+Com licença, tenho que reescrever meus modelos matemáticos...
 No matter. Even a loss is just more data to feed to the algorithm.
-No matter. Even a loss is just more data to feed to the algorithm.
+Não importa. Mesmo uma derrota são apenas mais dados para alimentar o algoritmo.
 Crunching numbers like Sharpedo, oh yeah.
-Crunching numbers like Sharpedo, oh yeah.
+Processando números mais rápido do que um Metagross, <i>oh yeah</i>.
 I'm just here for business, kid.
-I'm just here for business, kid.
+Estou aqui apenas a negócios, jovem.
 Doing a run for a few friends.
-Doing a run for a few friends.
+Fazendo um corre para alguns amigos.
 I'm wondering what made those strange grassy holes in the Amber Hills and the Floral Maze.
-I'm wondering what made those strange grassy holes in the Amber Hills and the Floral Maze.
+Me pergunto o que causou aqueles buracos estranhos de grama nas Colinas Âmbar e no Labirinto Floral.
 There's another one out by the Fin as well.
-There's another one out by the Fin as well.
+Tem um outro lá perto da Nadadeira, também.
 I ain't one of those superstitious types, but they don't look natural to me.
-I ain't one of those superstitious types, but they don't look natural to me.
+Não sou do tipo supersticioso, mas eles não parecem naturais para mim.
 This place's got some sick stuff.
-This place's got some sick stuff.
+Este lugar tem umas coisas muito iradas.
 Sometimes, the hacker lady gives me rips of old games.
-Sometimes, the hacker lady gives me rips of old games.
+Às vezes, a moça hacker me consegue umas cópias de jogos antigos.
 The publisher isn't gonna like that, heh.
-The publisher isn't gonna like that, heh.
+A distribuidora não vai gostar nada disso, heh.
 No
-No
+Não
 Yes
-Yes
+Sim
 [Map427]
 Leather- and cloth-bound books are neatly lined up.
 Leather- and cloth-bound books are neatly lined up.
