@@ -16958,67 +16958,67 @@ You notice a particularly large book with the title "1,000 Friends: A Kid's Guid
 You notice a particularly large book with the title "1,000 Friends: A Kid's Guide to Every Pokemon Species!"
 [Map228]
 Another child? Leave at once! If you don't, we won't hesitate to attack with our powerful Pokemon!
-Another child? Leave at once! If you don't, we won't hesitate to attack with our powerful Pokemon!
+Outra criança? Deixe-nos em paz! Se não deixar, não vamos hesitar em te atacar com nossos Pokémon poderosos!
 A Type: Null is restrained against the wall.
-A Type: Null is restrained against the wall.
+Um Type: Null está amarrado contra a parede.
 It's hard to read its expression, but it's easy to see its pain through its helmet.
-It's hard to read its expression, but it's easy to see its pain through its helmet.
+É difícil entender sua expressão, mas não de ver, mesmo através de seu elmo, que está sofrendo.
 You spot a Pokeball nested under the Pokemon. It's probably the ball it was caught with.
-You spot a Pokeball nested under the Pokemon. It's probably the ball it was caught with.
+Você nota uma Pokébola sob o Pokémon. Provavelmente é a bola com a qual foi capturado.
 Do you want to release the Pokemon?
-Do you want to release the Pokemon?
+Você quer soltar o Pokémon?
 You'll leave the Pokemon here for now.
-You'll leave the Pokemon here for now.
+Você o deixa aqui por enquanto.
 As soon as you untie one of the restraints, the Pokemon breaks free from the rest.
-As soon as you untie one of the restraints, the Pokemon breaks free from the rest.
+Assim que você desamarra uma das cordas, o Pokémon se liberta sozinho do resto.
 It seems like it wants to join you! Type: Null enters the Pokeball on its own.
-It seems like it wants to join you! Type: Null enters the Pokeball on its own.
+Parece que quer se juntar a você! Type: Null entra na Pokébola por conta própria.
 I see you've made it past the others.
-I see you've made it past the others.
+Vejo que você conseguiu passar pelos outros.
 I'll give you one last chance to turn around.
-I'll give you one last chance to turn around.
+Te darei uma última chance de voltar atrás.
 My Pokemon and I understand what needs to be done. We're going to stop you at all costs.
-My Pokemon and I understand what needs to be done. We're going to stop you at all costs.
+Meus Pokémon e eu sabemos o que precisa ser feito. Vamos te parar, custe o que custar.
 Alright, fine. I guess that's just how things will be.
-Alright, fine. I guess that's just how things will be.
+Tudo bem, que seja. Acho que é assim que as coisas devem ser.
 I shouldn't have expected a fairy tale ending.
-I shouldn't have expected a fairy tale ending.
+Eu não deveria estar esperando um final de conto de fadas.
 There are things bigger than the both us at play here.
-There are things bigger than the both us at play here.
+Há coisas muito maiores do que nós em jogo aqui.
 The right thing to do would be to leave and forget everything you've seen!
-The right thing to do would be to leave and forget everything you've seen!
+A coisa certa a fazer seria sair daqui e esquecer de tudo o que você viu!
 Just turn around and forget what you saw.
-Just turn around and forget what you saw.
+Só dê meia-volta e esqueça de tudo o que você viu.
 Please.
-Please.
+Por favor.
 We're so close to figuring it all out. Leave us alone.
-We're so close to figuring it all out. Leave us alone.
+Estamos tão próximos de entender tudo. Deixe-nos em paz.
 Damn, I thought I had gotten better. Guess all that work never really mattered.
-Damn, I thought I had gotten better. Guess all that work never really mattered.
+Caramba, pensei que tinha melhorado. Pelo visto, todo aquele trabalho nunca importou de verdade.
 I...
-I...
+Eu...
 ...
 ...
 Please. Don't.
-Please. Don't.
+Por favor. Não.
 No! We can't let a child ruin our plans!
-No! We can't let a child ruin our plans!
+Não! Não podemos deixar uma criança arruinar nossos planos!
 It's over, is it? We've failed, again.
-It's over, is it? We've failed, again.
+É o fim, não é? Fracassamos de novo.
 You might have beaten me, but you're not going to get through all of us.
-You might have beaten me, but you're not going to get through all of us.
+Você pode ter me derrotado, mas não vai conseguir passar por todos nós.
 I'm just the watch, there's still more of us in there.
-I'm just the watch, there's still more of us in there.
+Estou só de vigia, tem muitos outros de nós aqui.
 At least, I hope so.
-At least, I hope so.
+Pelo menos, é o que espero.
 No
-No
+Não
 Yes
-Yes
+Sim
 Leave.
-Leave.
+Sair.
 Battle him.
-Battle him.
+Batalhar.
 [Map229]
 A locked door. It has a slot for a keycard.
 Uma porta trancada. Possui uma abertura para a inserção de um cartão de acesso.
